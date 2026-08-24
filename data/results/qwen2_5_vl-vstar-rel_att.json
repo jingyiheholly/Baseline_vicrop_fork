@@ -1,0 +1,7011 @@
+[
+    {
+        "id": "0000000000",
+        "question": "What is the material of the glove?\n(A) rubber\n(B) cotton\n(C) kevlar\n(D) leather\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the material of the glove?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_4690.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                564,
+                142,
+                155,
+                157
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            549,
+            82,
+            773,
+            306
+        ]
+    },
+    {
+        "id": "0000000001",
+        "question": "What is the color of the dustpan?\n(A) purple\n(B) red\n(C) blue\n(D) white\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the dustpan?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_86101.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1599,
+                935,
+                45,
+                163
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            1533,
+            915,
+            1757,
+            1139
+        ]
+    },
+    {
+        "id": "0000000002",
+        "question": "What kind of animal is in the poster?\n(A) dove\n(B) horse\n(C) dog\n(D) cat\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What kind of animal is in the poster?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_10997.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                661,
+                880,
+                73,
+                150
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            660,
+            749,
+            884,
+            973
+        ]
+    },
+    {
+        "id": "0000000003",
+        "question": "What is the color of the woman's scarf?\n(A) white\n(B) red\n(C) yellow\n(D) green\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the woman's scarf?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_40973.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1825,
+                685,
+                31,
+                27
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1814,
+            610,
+            2038,
+            834
+        ]
+    },
+    {
+        "id": "0000000004",
+        "question": "What is the pose of the woman with yellow backpack?\n(A) walking\n(B) running\n(C) squatting\n(D) standing\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the pose of the woman with yellow backpack?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_33579.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1353,
+                305,
+                100,
+                153
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "A",
+        "bbox": [
+            1308,
+            221,
+            1532,
+            445
+        ]
+    },
+    {
+        "id": "0000000005",
+        "question": "What is the color of the cart?\n(A) red\n(B) white\n(C) black\n(D) green\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the cart?",
+        "labels": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_3568.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1544,
+                969,
+                127,
+                84
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            1376.0,
+            969.0,
+            1688.0,
+            1281.0
+        ]
+    },
+    {
+        "id": "0000000006",
+        "question": "What is the color of the candles?\n(A) red\n(B) yellow\n(C) gray\n(D) white\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the candles?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_9019.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1041,
+                174,
+                70,
+                156
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            786.0,
+            135.0,
+            1098.0,
+            447.0
+        ]
+    },
+    {
+        "id": "0000000007",
+        "question": "What is the color of the Apple logo?\n(A) polychromatic\n(B) red\n(C) white\n(D) silver\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the Apple logo?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_33492.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                172,
+                218,
+                19,
+                25
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "A",
+        "bbox": [
+            70,
+            165,
+            294,
+            389
+        ]
+    },
+    {
+        "id": "0000000008",
+        "question": "What is the color of the plastic stool?\n(A) black\n(B) blue\n(C) white\n(D) red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the plastic stool?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_44097.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                2029,
+                1196,
+                45,
+                45
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            2009,
+            1052,
+            2457,
+            1500
+        ]
+    },
+    {
+        "id": "0000000009",
+        "question": "What is the color of the tissue box?\n(A) gray\n(B) white\n(C) black\n(D) blue\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the tissue box?",
+        "labels": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_39518.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1424,
+                740,
+                58,
+                37
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            1308,
+            610,
+            1532,
+            834
+        ]
+    },
+    {
+        "id": "0000000010",
+        "question": "What is the color of the man's helmet?\n(A) white\n(B) red\n(C) yellow\n(D) blue\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the man's helmet?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_7428.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1332,
+                636,
+                21,
+                16
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            1250,
+            26,
+            1474,
+            250
+        ]
+    },
+    {
+        "id": "0000000011",
+        "question": "What is the color of the woman's shirt?\n(A) white\n(B) purple\n(C) blue\n(D) pink\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the woman's shirt?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_5413.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                416,
+                1171,
+                36,
+                45
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            378,
+            999,
+            602,
+            1223
+        ]
+    },
+    {
+        "id": "0000000012",
+        "question": "What is the color of the slippers?\n(A) black\n(B) red\n(C) blue\n(D) pink\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the slippers?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_4460.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1137,
+                881,
+                88,
+                62
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            1027,
+            749,
+            1251,
+            973
+        ]
+    },
+    {
+        "id": "0000000013",
+        "question": "What is the color of the cart?\n(A) green\n(B) white\n(C) black\n(D) silver\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the cart?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_50442.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                233,
+                747,
+                57,
+                64
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            214.0,
+            682.0,
+            572.0,
+            1040.0
+        ]
+    },
+    {
+        "id": "0000000014",
+        "question": "What is the cartoon character on the clock.\n(A) Bugs Bunny\n(B) Mickey Mouse\n(C) SpongeBob\n(D) Donald Duck\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the cartoon character on the clock.",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_37675.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                509,
+                419,
+                185,
+                165
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            499,
+            434,
+            723,
+            658
+        ]
+    },
+    {
+        "id": "0000000015",
+        "question": "What is the color of the suitcase?\n(A) red\n(B) gray\n(C) black\n(D) brown\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the suitcase?",
+        "labels": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_24546.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1411,
+                1201,
+                41,
+                25
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            632,
+            971,
+            856,
+            1195
+        ]
+    },
+    {
+        "id": "0000000016",
+        "question": "What is the color of the little girl's shirt?\n(A) yellow\n(B) pink\n(C) white\n(D) black\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the little girl's shirt?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_17.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1682,
+                1175,
+                28,
+                31
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1485,
+            748,
+            1933,
+            1196
+        ]
+    },
+    {
+        "id": "0000000017",
+        "question": "What is the color of the bicycle?\n(A) blue\n(B) white\n(C) silver\n(D) red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the bicycle?",
+        "labels": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_9230.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1202,
+                1095,
+                128,
+                74
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            1111,
+            1026,
+            1335,
+            1250
+        ]
+    },
+    {
+        "id": "0000000018",
+        "question": "What is the material of the stool?\n(A) bamboo\n(B) steel\n(C) plastic\n(D) wood\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the material of the stool?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_9611.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1505,
+                610,
+                85,
+                87
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            1344.0,
+            491.0,
+            1612.0,
+            759.0
+        ]
+    },
+    {
+        "id": "0000000019",
+        "question": "What is the color of the bucket?\n(A) white\n(B) red\n(C) black\n(D) green\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the bucket?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_50451.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                543,
+                1032,
+                46,
+                44
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            380,
+            860,
+            604,
+            1084
+        ]
+    },
+    {
+        "id": "0000000020",
+        "question": "What is the color of the shovel?\n(A) yellow\n(B) red\n(C) blue\n(D) black\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the shovel?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_65370.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                877,
+                1234,
+                10,
+                25
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            745,
+            1110,
+            969,
+            1334
+        ]
+    },
+    {
+        "id": "0000000021",
+        "question": "What kind of animal is on the blue sail?\n(A) spider\n(B) dog\n(C) fish\n(D) bird\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What kind of animal is on the blue sail?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_47397.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                846,
+                419,
+                73,
+                139
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            716.0,
+            530.0,
+            984.0,
+            798.0
+        ]
+    },
+    {
+        "id": "0000000022",
+        "question": "What is the color of the SUV car?\n(A) black\n(B) red\n(C) silver\n(D) blue\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the SUV car?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_10919.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1403,
+                723,
+                63,
+                32
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            1163.0,
+            531.0,
+            1475.0,
+            843.0
+        ]
+    },
+    {
+        "id": "0000000023",
+        "question": "What is the color of the pink-haired woman's handbag?\n(A) brown\n(B) white\n(C) red\n(D) pink\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the pink-haired woman's handbag?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_26968.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1160,
+                1055,
+                28,
+                74
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1028,
+            999,
+            1252,
+            1223
+        ]
+    },
+    {
+        "id": "0000000024",
+        "question": "What is the color of the car?\n(A) white\n(B) black\n(C) silver\n(D) red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the car?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_38155.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                221,
+                737,
+                107,
+                40
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            154,
+            582,
+            378,
+            806
+        ]
+    },
+    {
+        "id": "0000000025",
+        "question": "What is the color of the bicycle?\n(A) black\n(B) red\n(C) white\n(D) yellow\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the bicycle?",
+        "labels": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_28073.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1861,
+                953,
+                45,
+                30
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            1842,
+            832,
+            2066,
+            1056
+        ]
+    },
+    {
+        "id": "0000000026",
+        "question": "What is the color of the parachute?\n(A) blue\n(B) yellow\n(C) green\n(D) red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the parachute?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_5387.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1295,
+                80,
+                40,
+                53
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1280,
+            26,
+            1504,
+            250
+        ]
+    },
+    {
+        "id": "0000000027",
+        "question": "What is the color of the motorcycle?\n(A) blue\n(B) orange\n(C) white\n(D) black\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the motorcycle?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_23893.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                108,
+                805,
+                46,
+                58
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            1197,
+            1026,
+            1421,
+            1250
+        ]
+    },
+    {
+        "id": "0000000028",
+        "question": "What is the color of the woman's jacket?\n(A) black\n(B) red\n(C) blue\n(D) orange\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the woman's jacket?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_7018.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                583,
+                1762,
+                28,
+                42
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            582,
+            1640,
+            806,
+            1864
+        ]
+    },
+    {
+        "id": "0000000029",
+        "question": "What is the color of the man's cap?\n(A) white\n(B) red\n(C) gray\n(D) blue\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the man's cap?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_6965.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                939,
+                1014,
+                19,
+                11
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            82,
+            1776,
+            306,
+            2000
+        ]
+    },
+    {
+        "id": "0000000030",
+        "question": "What is the color of the pet collar?\n(A) purple\n(B) red\n(C) yellow\n(D) black\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the pet collar?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_52155.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                719,
+                726,
+                21,
+                67
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            98,
+            1026,
+            322,
+            1250
+        ]
+    },
+    {
+        "id": "0000000031",
+        "question": "What is the color of the telephone?\n(A) green\n(B) white\n(C) orange\n(D) blue\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the telephone?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_30034.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                806,
+                1076,
+                25,
+                28
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1083,
+            915,
+            1307,
+            1139
+        ]
+    },
+    {
+        "id": "0000000032",
+        "question": "What is the color of the water bottle?\n(A) black\n(B) red\n(C) white\n(D) blue\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the water bottle?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_5674.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                43,
+                632,
+                26,
+                68
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            0,
+            554,
+            224,
+            778
+        ]
+    },
+    {
+        "id": "0000000033",
+        "question": "What is the color of the man's cap?\n(A) yellow\n(B) red\n(C) gray\n(D) green\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the man's cap?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_5346.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1069,
+                980,
+                44,
+                18
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            1028,
+            971,
+            1252,
+            1195
+        ]
+    },
+    {
+        "id": "0000000034",
+        "question": "What is the color of the helmet?\n(A) green\n(B) blue\n(C) red\n(D) white\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the helmet?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_39678.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                668,
+                822,
+                19,
+                19
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "A",
+        "bbox": [
+            492,
+            776,
+            716,
+            1000
+        ]
+    },
+    {
+        "id": "0000000035",
+        "question": "What is the color of the woman's bikini?\n(A) white\n(B) red\n(C) black\n(D) yellow\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the woman's bikini?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_11528.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                170,
+                1318,
+                19,
+                32
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            82,
+            1310,
+            306,
+            1534
+        ]
+    },
+    {
+        "id": "0000000036",
+        "question": "What is the color of the flower?\n(A) pink\n(B) yellow\n(C) red\n(D) white\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the flower?",
+        "labels": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_4988.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1356,
+                1073,
+                70,
+                33
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            1123.0,
+            1052.0,
+            1435.0,
+            1364.0
+        ]
+    },
+    {
+        "id": "0000000037",
+        "question": "What is the color of the clock?\n(A) black\n(B) yellow\n(C) green\n(D) red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the clock?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_16306.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1372,
+                832,
+                44,
+                29
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "C",
+        "bbox": [
+            1310,
+            638,
+            1534,
+            862
+        ]
+    },
+    {
+        "id": "0000000038",
+        "question": "Is the color of the motorcycle orange or green?\n(A) green\n(B) orange\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the color of the motorcycle orange or green?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_6422.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                410,
+                740,
+                109,
+                101
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            323,
+            638,
+            547,
+            862
+        ]
+    },
+    {
+        "id": "0000000039",
+        "question": "What is the color of the bag?\n(A) white\n(B) black\n(C) purple\n(D) yellow\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the bag?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_56573.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                674,
+                1014,
+                20,
+                39
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            1730,
+            221,
+            1954,
+            445
+        ]
+    },
+    {
+        "id": "0000000040",
+        "question": "Is the color of the motorcycle red or blue?\n(A) red\n(B) blue\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the color of the motorcycle red or blue?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_4658.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                0,
+                1007,
+                100,
+                91
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            0,
+            971,
+            224,
+            1195
+        ]
+    },
+    {
+        "id": "0000000041",
+        "question": "What is the color of the man's cap?\n(A) white\n(B) green\n(C) black\n(D) red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the man's cap?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_13337.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                500,
+                1276,
+                19,
+                14
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            246.0,
+            1123.0,
+            558.0,
+            1435.0
+        ]
+    },
+    {
+        "id": "0000000042",
+        "question": "What is the color of the van?\n(A) red\n(B) white\n(C) silver\n(D) black\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the van?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_10204.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                520,
+                1002,
+                64,
+                29
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            493,
+            859,
+            941,
+            1307
+        ]
+    },
+    {
+        "id": "0000000043",
+        "question": "What is the color of the car?\n(A) red\n(B) white\n(C) silver\n(D) black\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the car?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_43391.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                314,
+                920,
+                108,
+                50
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            223,
+            749,
+            447,
+            973
+        ]
+    },
+    {
+        "id": "0000000044",
+        "question": "What is the color of the toothbrush?\n(A) green\n(B) blue\n(C) yellow\n(D) red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the toothbrush?",
+        "labels": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_65476.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                270,
+                629,
+                50,
+                8
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "B",
+        "bbox": [
+            2677,
+            665,
+            2901,
+            889
+        ]
+    },
+    {
+        "id": "0000000045",
+        "question": "What is the color of the handbag?\n(A) brown\n(B) black\n(C) red\n(D) white\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the handbag?",
+        "labels": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_42562.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1738,
+                944,
+                20,
+                49
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1714.0,
+            941.0,
+            2026.0,
+            1253.0
+        ]
+    },
+    {
+        "id": "0000000046",
+        "question": "What is the color of the man's cap?\n(A) white\n(B) blue\n(C) red\n(D) black\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the man's cap?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_30411.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                23,
+                896,
+                15,
+                9
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            975,
+            276,
+            1199,
+            500
+        ]
+    },
+    {
+        "id": "0000000047",
+        "question": "What is the color of the fire hydrant?\n(A) yellow\n(B) white\n(C) red\n(D) black\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the fire hydrant?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_10415.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                383,
+                1246,
+                22,
+                43
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            211,
+            1138,
+            435,
+            1362
+        ]
+    },
+    {
+        "id": "0000000048",
+        "question": "What is the color of the seesaw?\n(A) white\n(B) red\n(C) black\n(D) yellow\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the seesaw?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_79105.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                566,
+                854,
+                246,
+                78
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            533.0,
+            857.0,
+            845.0,
+            1169.0
+        ]
+    },
+    {
+        "id": "0000000049",
+        "question": "What is the color of the plastic stool?\n(A) black\n(B) blue\n(C) white\n(D) red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the plastic stool?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_29744.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                495,
+                842,
+                24,
+                21
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            420.0,
+            830.0,
+            732.0,
+            1142.0
+        ]
+    },
+    {
+        "id": "0000000050",
+        "question": "What is the color of the motorcycle helmet?\n(A) white\n(B) blue\n(C) red\n(D) black\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the motorcycle helmet?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_80352.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                304,
+                1111,
+                30,
+                28
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            279.0,
+            1107.0,
+            591.0,
+            1419.0
+        ]
+    },
+    {
+        "id": "0000000051",
+        "question": "What is the color of the helmet?\n(A) red\n(B) yellow\n(C) white\n(D) blue\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the helmet?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_25212.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1776,
+                994,
+                8,
+                8
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "A",
+        "bbox": [
+            1582,
+            915,
+            1806,
+            1139
+        ]
+    },
+    {
+        "id": "0000000052",
+        "question": "What is the color of the luggage?\n(A) red\n(B) yellow\n(C) green\n(D) black\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the luggage?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_19483.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                343,
+                779,
+                109,
+                212
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            249,
+            776,
+            473,
+            1000
+        ]
+    },
+    {
+        "id": "0000000053",
+        "question": "What is the color of the trash can?\n(A) black\n(B) yellow\n(C) green\n(D) red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the trash can?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_7081.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1088,
+                1018,
+                51,
+                66
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            942,
+            888,
+            1166,
+            1112
+        ]
+    },
+    {
+        "id": "0000000054",
+        "question": "What is the color of the scooter?\n(A) orange\n(B) green\n(C) black\n(D) blue\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the scooter?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_35748.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1749,
+                895,
+                53,
+                49
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            1735.0,
+            268.0,
+            2003.0,
+            536.0
+        ]
+    },
+    {
+        "id": "0000000055",
+        "question": "What is the color of the dress?\n(A) white\n(B) black\n(C) pink\n(D) red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the dress?",
+        "labels": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_59482.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1766,
+                464,
+                29,
+                95
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "D",
+        "bbox": [
+            1673,
+            360,
+            1897,
+            584
+        ]
+    },
+    {
+        "id": "0000000056",
+        "question": "What is the color of the cyclist's box?\n(A) green\n(B) black\n(C) yellow\n(D) red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the cyclist's box?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_25835.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                344,
+                745,
+                32,
+                62
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            133.0,
+            685.0,
+            401.0,
+            953.0
+        ]
+    },
+    {
+        "id": "0000000057",
+        "question": "What is the color of the bicycle?\n(A) yellow\n(B) white\n(C) red\n(D) black\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the bicycle?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_30179.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1348,
+                1353,
+                46,
+                41
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            1195,
+            1165,
+            1419,
+            1389
+        ]
+    },
+    {
+        "id": "0000000058",
+        "question": "What is the color of the flag?\n(A) red and yellow\n(B) blue and yellow\n(C) blue and red\n(D) green and white\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the flag?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_25219.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1634,
+                1140,
+                27,
+                31
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1507,
+            1221,
+            1731,
+            1445
+        ]
+    },
+    {
+        "id": "0000000059",
+        "question": "What is the color of the cyclist's bag?\n(A) orange and black\n(B) white and red\n(C) red and blue\n(D) blue and gray\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the cyclist's bag?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_38195.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1550,
+                1112,
+                44,
+                70
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1532,
+            1054,
+            1756,
+            1278
+        ]
+    },
+    {
+        "id": "0000000060",
+        "question": "What is the breed of the dog?\n(A) Husky\n(B) corgi\n(C) Dalmatian\n(D) golden retriever\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the breed of the dog?",
+        "labels": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_20519.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                652,
+                1250,
+                63,
+                39
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            615,
+            1165,
+            839,
+            1389
+        ]
+    },
+    {
+        "id": "0000000061",
+        "question": "What is the color of the dog?\n(A) white\n(B) brown\n(C) golden\n(D) black\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the dog?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_717.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                615,
+                634,
+                61,
+                58
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            548,
+            471,
+            772,
+            695
+        ]
+    },
+    {
+        "id": "0000000062",
+        "question": "What is the color of the motorcycle?\n(A) orange\n(B) red\n(C) white\n(D) black\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the motorcycle?",
+        "labels": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_66699.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1826,
+                1251,
+                48,
+                41
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            1526.0,
+            1063.0,
+            1884.0,
+            1421.0
+        ]
+    },
+    {
+        "id": "0000000063",
+        "question": "What is the color of the car?\n(A) blue\n(B) black\n(C) red\n(D) silver\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the car?",
+        "labels": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_4020.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1315,
+                1216,
+                115,
+                68
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            1276,
+            1081,
+            1500,
+            1305
+        ]
+    },
+    {
+        "id": "0000000064",
+        "question": "Does the kid have curly hair or straight hair?\n(A) curly hair\n(B) straight hair\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Does the kid have curly hair or straight hair?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_10225.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1403,
+                998,
+                65,
+                184
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1163.0,
+            729.0,
+            1475.0,
+            1041.0
+        ]
+    },
+    {
+        "id": "0000000065",
+        "question": "What is the color of the broom?\n(A) black\n(B) yellow\n(C) gray\n(D) red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the broom?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_80880.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1818,
+                391,
+                137,
+                295
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "A",
+        "bbox": [
+            1730,
+            471,
+            1954,
+            695
+        ]
+    },
+    {
+        "id": "0000000066",
+        "question": "What is the color of the body of the bucket?\n(A) green\n(B) white\n(C) black\n(D) red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the body of the bucket?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_84131.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1283,
+                881,
+                39,
+                49
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1252,
+            776,
+            1476,
+            1000
+        ]
+    },
+    {
+        "id": "0000000067",
+        "question": "What is the color of the scarf?\n(A) red\n(B) green\n(C) white\n(D) yellow\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the scarf?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_30935.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1091,
+                741,
+                50,
+                25
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1252,
+            1165,
+            1476,
+            1389
+        ]
+    },
+    {
+        "id": "0000000068",
+        "question": "Is the flag red or white?\n(A) white\n(B) red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the flag red or white?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_10033.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1648,
+                678,
+                29,
+                81
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1589,
+            638,
+            1813,
+            862
+        ]
+    },
+    {
+        "id": "0000000069",
+        "question": "How many people are in the oil painting?\n(A) 4 people\n(B) 0 people\n(C) 2 people\n(D) 1 person\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "How many people are in the oil painting?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_10720.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1448,
+                343,
+                76,
+                122
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "B",
+        "bbox": [
+            1474,
+            1276,
+            1698,
+            1500
+        ]
+    },
+    {
+        "id": "0000000070",
+        "question": "What is the color of the dog?\n(A) gray\n(B) black\n(C) brown\n(D) white\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the dog?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_38610.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1223,
+                643,
+                29,
+                18
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1005.0,
+            574.0,
+            1273.0,
+            842.0
+        ]
+    },
+    {
+        "id": "0000000071",
+        "question": "What is the color of the paraglider?\n(A) white\n(B) blue\n(C) pink\n(D) red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the paraglider?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_10701.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1146,
+                785,
+                25,
+                27
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1052.0,
+            504.0,
+            1364.0,
+            816.0
+        ]
+    },
+    {
+        "id": "0000000072",
+        "question": "What is the color of the woman's dress?\n(A) pink\n(B) red\n(C) black\n(D) white\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the woman's dress?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_19272.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1510,
+                1337,
+                26,
+                57
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "C",
+        "bbox": [
+            1451,
+            1193,
+            1675,
+            1417
+        ]
+    },
+    {
+        "id": "0000000073",
+        "question": "What is the color of the cleaning cloth?\n(A) blue\n(B) red\n(C) white\n(D) green\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the cleaning cloth?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_7347.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                518,
+                897,
+                108,
+                111
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            464,
+            776,
+            688,
+            1000
+        ]
+    },
+    {
+        "id": "0000000074",
+        "question": "What is the color of the umbrella?\n(A) purple\n(B) black\n(C) blue\n(D) red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the umbrella?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_64897.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                308,
+                792,
+                36,
+                28
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            268,
+            693,
+            492,
+            917
+        ]
+    },
+    {
+        "id": "0000000075",
+        "question": "What is the color of the backpack?\n(A) gray\n(B) white\n(C) yellow\n(D) red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the backpack?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_28392.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                23,
+                1132,
+                37,
+                28
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            0,
+            1110,
+            224,
+            1334
+        ]
+    },
+    {
+        "id": "0000000076",
+        "question": "What is the color of the umbrella?\n(A) red\n(B) blue\n(C) black\n(D) purple\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the umbrella?",
+        "labels": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_60786.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1103,
+                1370,
+                23,
+                21
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            915,
+            1274,
+            1139,
+            1498
+        ]
+    },
+    {
+        "id": "0000000077",
+        "question": "What is the color of the baby carriage?\n(A) red\n(B) blue\n(C) black\n(D) green\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the baby carriage?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_63876.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                638,
+                992,
+                54,
+                51
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            499,
+            859,
+            723,
+            1083
+        ]
+    },
+    {
+        "id": "0000000078",
+        "question": "What is the color of the watch?\n(A) blue\n(B) silver\n(C) white\n(D) black\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the watch?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_16854.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                494,
+                891,
+                14,
+                30
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "C",
+        "bbox": [
+            408,
+            860,
+            632,
+            1084
+        ]
+    },
+    {
+        "id": "0000000079",
+        "question": "Is the color of the bus red or yellow?\n(A) yellow\n(B) red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the color of the bus red or yellow?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_7065.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1150,
+                896,
+                101,
+                53
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1055,
+            832,
+            1279,
+            1056
+        ]
+    },
+    {
+        "id": "0000000080",
+        "question": "What is the color of the flute?\n(A) black\n(B) white\n(C) yellow\n(D) silver\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the flute?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_55722.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1507,
+                1146,
+                79,
+                42
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "A",
+        "bbox": [
+            1475,
+            1082,
+            1699,
+            1306
+        ]
+    },
+    {
+        "id": "0000000081",
+        "question": "What is the color of the flag?\n(A) red\n(B) yellow\n(C) white\n(D) blue\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the flag?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_26085.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                84,
+                793,
+                40,
+                46
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            0,
+            743.0,
+            402.0,
+            1145.0
+        ]
+    },
+    {
+        "id": "0000000082",
+        "question": "What is the color of the soda can?\n(A) silver\n(B) red\n(C) white\n(D) green\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the soda can?",
+        "labels": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_66657.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                117,
+                1234,
+                8,
+                12
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "C",
+        "bbox": [
+            1952,
+            221,
+            2176,
+            445
+        ]
+    },
+    {
+        "id": "0000000083",
+        "question": "What is the color of the handbag?\n(A) white\n(B) red\n(C) black\n(D) yellow\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the handbag?",
+        "labels": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_31511.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                2278,
+                1010,
+                18,
+                35
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            2097,
+            860,
+            2321,
+            1084
+        ]
+    },
+    {
+        "id": "0000000084",
+        "question": "What is the color of the straw?\n(A) black\n(B) red\n(C) pink\n(D) white\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the straw?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_68625.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1744,
+                920,
+                15,
+                48
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "A",
+        "bbox": [
+            1589,
+            915,
+            1813,
+            1139
+        ]
+    },
+    {
+        "id": "0000000085",
+        "question": "What is the color of the bus?\n(A) blue\n(B) red\n(C) yellow\n(D) white\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the bus?",
+        "labels": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_34040.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                655,
+                1207,
+                119,
+                55
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            582,
+            1111,
+            806,
+            1335
+        ]
+    },
+    {
+        "id": "0000000086",
+        "question": "What is the color of the trash can?\n(A) black\n(B) silver\n(C) yellow\n(D) green\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the trash can?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_29509.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                2067,
+                1002,
+                10,
+                19
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            810,
+            221,
+            1034,
+            445
+        ]
+    },
+    {
+        "id": "0000000087",
+        "question": "What is the color of the guard's glove?\n(A) black\n(B) white\n(C) blue\n(D) brown\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the guard's glove?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_41908.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1967,
+                1225,
+                15,
+                20
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1561,
+            582,
+            1785,
+            806
+        ]
+    },
+    {
+        "id": "0000000088",
+        "question": "What is the color of the comb?\n(A) brown\n(B) red\n(C) purple\n(D) black\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the comb?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_7429.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                909,
+                416,
+                178,
+                55
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            888,
+            388,
+            1112,
+            612
+        ]
+    },
+    {
+        "id": "0000000089",
+        "question": "What is the color of the electric rickshaw?\n(A) green\n(B) red\n(C) black\n(D) yellow\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the electric rickshaw?",
+        "labels": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_55332.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                223,
+                2057,
+                51,
+                45
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            102.0,
+            1005.0,
+            370.0,
+            1273.0
+        ]
+    },
+    {
+        "id": "0000000090",
+        "question": "What is the color of the truck?\n(A) white\n(B) black\n(C) yellow\n(D) silver\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the truck?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_17108.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1045,
+                1043,
+                87,
+                116
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            942,
+            1026,
+            1166,
+            1250
+        ]
+    },
+    {
+        "id": "0000000091",
+        "question": "What is the color of the chair?\n(A) green\n(B) yellow\n(C) white\n(D) black\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the chair?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_4203.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                175,
+                473,
+                92,
+                76
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            126,
+            332,
+            350,
+            556
+        ]
+    },
+    {
+        "id": "0000000092",
+        "question": "What is the color of the messenger bag?\n(A) red\n(B) brown\n(C) white\n(D) black\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the messenger bag?",
+        "labels": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_16825.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                182,
+                1295,
+                26,
+                69
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            77.0,
+            1185.0,
+            345.0,
+            1453.0
+        ]
+    },
+    {
+        "id": "0000000093",
+        "question": "What is the color of the helmet?\n(A) white\n(B) yellow\n(C) black\n(D) red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the helmet?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_42585.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                926,
+                1285,
+                23,
+                29
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            912,
+            1165,
+            1136,
+            1389
+        ]
+    },
+    {
+        "id": "0000000094",
+        "question": "What is the color of the backpack?\n(A) red\n(B) black\n(C) white\n(D) yellow\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the backpack?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_9877.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                2137,
+                994,
+                57,
+                72
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            2026,
+            971,
+            2250,
+            1195
+        ]
+    },
+    {
+        "id": "0000000095",
+        "question": "What is the color of the watchband?\n(A) purple\n(B) blue\n(C) red\n(D) black\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the watchband?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_11405.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1415,
+                1045,
+                39,
+                15
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1276,
+            1028,
+            1500,
+            1252
+        ]
+    },
+    {
+        "id": "0000000096",
+        "question": "What is the color of the bottle cap?\n(A) blue\n(B) white\n(C) red\n(D) orange\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the bottle cap?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_66471.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1037,
+                757,
+                12,
+                11
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            914,
+            638,
+            1138,
+            862
+        ]
+    },
+    {
+        "id": "0000000097",
+        "question": "What is the color of the umbrella?\n(A) red\n(B) blue\n(C) black\n(D) white\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the umbrella?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_11290.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1973,
+                1232,
+                59,
+                37
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1918,
+            1082,
+            2142,
+            1306
+        ]
+    },
+    {
+        "id": "0000000098",
+        "question": "Does the flag have two or three colors?\n(A) two colors\n(B) three colors\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Does the flag have two or three colors?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_5281.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1952,
+                1145,
+                64,
+                83
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "B",
+        "bbox": [
+            1814,
+            1026,
+            2038,
+            1250
+        ]
+    },
+    {
+        "id": "0000000099",
+        "question": "What is the color of the dog?\n(A) gray\n(B) yellow\n(C) brown\n(D) black and white\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the dog?",
+        "labels": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_59664.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                292,
+                901,
+                26,
+                17
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            155,
+            888,
+            379,
+            1112
+        ]
+    },
+    {
+        "id": "0000000100",
+        "question": "What is the color of the woman's handbag?\n(A) white\n(B) red\n(C) brown\n(D) black\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the woman's handbag?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_38669.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                3225,
+                925,
+                36,
+                84
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            3047,
+            915,
+            3271,
+            1139
+        ]
+    },
+    {
+        "id": "0000000101",
+        "question": "What is the color of the life buoy?\n(A) green and white\n(B) red and white\n(C) yellow and red\n(D) blue and white\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the life buoy?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_27986.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                2055,
+                1038,
+                25,
+                23
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            2482.0,
+            1163.0,
+            2794.0,
+            1475.0
+        ]
+    },
+    {
+        "id": "0000000102",
+        "question": "What is the color of the mailbox?\n(A) red\n(B) white\n(C) black\n(D) yellow\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the mailbox?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_86882.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1015,
+                1095,
+                50,
+                48
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            976.0,
+            935.0,
+            1244.0,
+            1203.0
+        ]
+    },
+    {
+        "id": "0000000103",
+        "question": "What is the color of the lock?\n(A) yellow\n(B) silver\n(C) golden\n(D) red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the lock?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_70112.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                587,
+                1305,
+                68,
+                56
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            582,
+            1226,
+            806,
+            1450
+        ]
+    },
+    {
+        "id": "0000000104",
+        "question": "What is the color of the tent?\n(A) yellow\n(B) green\n(C) blue\n(D) white\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the tent?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_7668.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1958,
+                405,
+                97,
+                58
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1927,
+            249,
+            2151,
+            473
+        ]
+    },
+    {
+        "id": "0000000105",
+        "question": "What is the color of the bottle cap?\n(A) white\n(B) black\n(C) red\n(D) blue\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the bottle cap?",
+        "labels": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_7609.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1348,
+                789,
+                22,
+                17
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            1201.0,
+            768.0,
+            1469.0,
+            1036.0
+        ]
+    },
+    {
+        "id": "0000000106",
+        "question": "What is the color of the earring?\n(A) blue\n(B) red\n(C) silver\n(D) pink\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the earring?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_11370.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                980,
+                613,
+                12,
+                43
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            915,
+            464,
+            1139,
+            688
+        ]
+    },
+    {
+        "id": "0000000107",
+        "question": "What is the color of the apples?\n(A) green\n(B) yellow\n(C) red\n(D) dark red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the apples?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_1244.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1929,
+                811,
+                105,
+                52
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1786.0,
+            802.0,
+            2098.0,
+            1114.0
+        ]
+    },
+    {
+        "id": "0000000108",
+        "question": "What is the color of the swim ring?\n(A) white\n(B) yellow\n(C) blue\n(D) orange\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the swim ring?",
+        "labels": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_51837.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                117,
+                723,
+                42,
+                44
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            1652.0,
+            102.0,
+            1920.0,
+            370.0
+        ]
+    },
+    {
+        "id": "0000000109",
+        "question": "What is the color of the tablecloth?\n(A) green\n(B) red\n(C) white\n(D) blue\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the tablecloth?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_58805.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1872,
+                1287,
+                62,
+                49
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "A",
+        "bbox": [
+            1592.0,
+            1126.0,
+            1950.0,
+            1484.0
+        ]
+    },
+    {
+        "id": "0000000110",
+        "question": "What is the color of the hat?\n(A) black\n(B) pink\n(C) yellow\n(D) white\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the hat?",
+        "labels": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_31451.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                888,
+                1363,
+                18,
+                12
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            855.0,
+            1185.0,
+            1123.0,
+            1453.0
+        ]
+    },
+    {
+        "id": "0000000111",
+        "question": "Is the flag blue and yellow or red and yellow?\n(A) red and yellow\n(B) blue and yellow\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the flag blue and yellow or red and yellow?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_10885.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                317,
+                493,
+                40,
+                110
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            336.0,
+            52.0,
+            648.0,
+            364.0
+        ]
+    },
+    {
+        "id": "0000000112",
+        "question": "What is the color of the bench?\n(A) gray\n(B) red\n(C) yellow\n(D) green\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the bench?",
+        "labels": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_7683.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                1809,
+                1219,
+                176,
+                63
+            ]
+        ],
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            1786,
+            1082,
+            2010,
+            1306
+        ]
+    },
+    {
+        "id": "0000000113",
+        "question": "Is the color of the plastic bucket black or green?\n(A) green\n(B) black\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the color of the plastic bucket black or green?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_9957.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                2303,
+                422,
+                138,
+                121
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            2232,
+            332,
+            2456,
+            556
+        ]
+    },
+    {
+        "id": "0000000114",
+        "question": "What is the color of the plastic basin?\n(A) blue\n(B) yellow\n(C) pink\n(D) white\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the plastic basin?",
+        "labels": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C",
+            "C"
+        ],
+        "image_path": "./data/vstar/images/direct_attributes/sa_10052.jpg",
+        "category": "direct_attributes",
+        "gt_bbox": [
+            [
+                2583,
+                1227,
+                94,
+                58
+            ]
+        ],
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            2490,
+            1082,
+            2714,
+            1306
+        ]
+    },
+    {
+        "id": "0000000115",
+        "question": "Is the telephone on the left or right side of the hand lamp?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the telephone on the left or right side of the hand lamp?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_69962.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1478,
+                386,
+                63,
+                121
+            ],
+            [
+                1778,
+                323,
+                150,
+                135
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1757,
+            249,
+            1981,
+            473
+        ]
+    },
+    {
+        "id": "0000000116",
+        "question": "Is the red car on the left or right side of the police car?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the red car on the left or right side of the police car?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_19421.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1353,
+                1069,
+                24,
+                18
+            ],
+            [
+                1621,
+                1080,
+                90,
+                37
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1505,
+            999,
+            1729,
+            1223
+        ]
+    },
+    {
+        "id": "0000000117",
+        "question": "Is the drum on the left or right side of the yellow balloon?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the drum on the left or right side of the yellow balloon?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_7228.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                136,
+                835,
+                91,
+                80
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            189.0,
+            354.0,
+            591.0,
+            756.0
+        ]
+    },
+    {
+        "id": "0000000118",
+        "question": "Is the motorcycle on the left or right side of the dog?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the motorcycle on the left or right side of the dog?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_6183.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1455,
+                1302,
+                117,
+                77
+            ],
+            [
+                684,
+                945,
+                150,
+                110
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "A",
+        "bbox": [
+            1307,
+            1165,
+            1531,
+            1389
+        ]
+    },
+    {
+        "id": "0000000119",
+        "question": "Is the cyclist on the left or right side of the sculpture?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the cyclist on the left or right side of the sculpture?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_41869.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1396,
+                879,
+                23,
+                45
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1199.0,
+            848.0,
+            1557.0,
+            1206.0
+        ]
+    },
+    {
+        "id": "0000000120",
+        "question": "Is the baby stroller on the left or right side of the person in orange?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the baby stroller on the left or right side of the person in orange?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_79349.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                652,
+                855,
+                31,
+                34
+            ],
+            [
+                410,
+                840,
+                28,
+                42
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1139,
+            749,
+            1363,
+            973
+        ]
+    },
+    {
+        "id": "0000000121",
+        "question": "Is the red backpack on the left or right side of the clock?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the red backpack on the left or right side of the clock?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_4137.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1922,
+                1011,
+                64,
+                77
+            ],
+            [
+                1035,
+                692,
+                71,
+                62
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1842,
+            665,
+            2066,
+            889
+        ]
+    },
+    {
+        "id": "0000000122",
+        "question": "Is the bell above or below the clock?\n(A) above\n(B) below\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the bell above or below the clock?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_28639.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                942,
+                660,
+                36,
+                72
+            ],
+            [
+                921,
+                493,
+                63,
+                48
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            915,
+            606,
+            1139,
+            830
+        ]
+    },
+    {
+        "id": "0000000123",
+        "question": "Is the orange luggage on the left or right side of the purple umbrella?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the orange luggage on the left or right side of the purple umbrella?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_5593.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1347,
+                1303,
+                46,
+                129
+            ],
+            [
+                164,
+                1199,
+                103,
+                44
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            577,
+            1221,
+            801,
+            1445
+        ]
+    },
+    {
+        "id": "0000000124",
+        "question": "Is the dog on the left or right side of the golden tower?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the dog on the left or right side of the golden tower?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_31586.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                641,
+                901,
+                21,
+                32
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            577,
+            749,
+            801,
+            973
+        ]
+    },
+    {
+        "id": "0000000125",
+        "question": "Is the shark doll above or below the banana doll?\n(A) below\n(B) above\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the shark doll above or below the banana doll?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_52228.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1484,
+                57,
+                208,
+                125
+            ],
+            [
+                1515,
+                254,
+                47,
+                96
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1455,
+            0,
+            1679,
+            224
+        ]
+    },
+    {
+        "id": "0000000126",
+        "question": "Is the trash can on the left or right side of the baby carriage?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the trash can on the left or right side of the baby carriage?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_61121.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1268,
+                929,
+                35,
+                37
+            ],
+            [
+                1529,
+                935,
+                32,
+                35
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "B",
+        "bbox": [
+            1420,
+            888,
+            1644,
+            1112
+        ]
+    },
+    {
+        "id": "0000000127",
+        "question": "Is the seesaw on the left or right side of the red vehicle?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the seesaw on the left or right side of the red vehicle?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_53509.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                2625,
+                1002,
+                192,
+                76
+            ],
+            [
+                2388,
+                835,
+                80,
+                46
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            2665.0,
+            935.0,
+            2933,
+            1203.0
+        ]
+    },
+    {
+        "id": "0000000128",
+        "question": "Is the umbrella on the left or right side of the traffic light?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the umbrella on the left or right side of the traffic light?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_10313.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1772,
+                1152,
+                144,
+                100
+            ],
+            [
+                1479,
+                984,
+                42,
+                103
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1730,
+            1054,
+            1954,
+            1278
+        ]
+    },
+    {
+        "id": "0000000129",
+        "question": "Is the cyclist on the left or right side of the woman's handbag?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the cyclist on the left or right side of the woman's handbag?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_23098.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1040,
+                971,
+                28,
+                41
+            ],
+            [
+                1974,
+                1002,
+                21,
+                24
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1786,
+            915,
+            2010,
+            1139
+        ]
+    },
+    {
+        "id": "0000000130",
+        "question": "Is the wristband on the left or right side of the dog?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the wristband on the left or right side of the dog?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_7826.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                124,
+                960,
+                20,
+                24
+            ],
+            [
+                648,
+                1262,
+                170,
+                84
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            610,
+            892,
+            834,
+            1116
+        ]
+    },
+    {
+        "id": "0000000131",
+        "question": "Is the dog on the left or right side of the train?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the dog on the left or right side of the train?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_25747.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1863,
+                797,
+                23,
+                31
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1820.0,
+            518.0,
+            2088.0,
+            786.0
+        ]
+    },
+    {
+        "id": "0000000132",
+        "question": "Is the soccer ball on the left or right side of the water dispenser?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the soccer ball on the left or right side of the water dispenser?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_40188.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1344,
+                942,
+                19,
+                20
+            ],
+            [
+                763,
+                766,
+                20,
+                59
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            2034,
+            1026,
+            2258,
+            1250
+        ]
+    },
+    {
+        "id": "0000000133",
+        "question": "Is the dog on the left or right side of the scooter?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the dog on the left or right side of the scooter?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_3194.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                875,
+                1231,
+                161,
+                112
+            ],
+            [
+                1723,
+                916,
+                97,
+                97
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "B",
+        "bbox": [
+            1811,
+            832,
+            2035,
+            1056
+        ]
+    },
+    {
+        "id": "0000000134",
+        "question": "Is the trash can on the left or right side of the black chair?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the trash can on the left or right side of the black chair?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_5156.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1312,
+                823,
+                50,
+                73
+            ],
+            [
+                1443,
+                837,
+                45,
+                54
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1102.0,
+            695.0,
+            1370.0,
+            963.0
+        ]
+    },
+    {
+        "id": "0000000135",
+        "question": "Is the person with white trousers on the left or right side of the person in blue?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the person with white trousers on the left or right side of the person in blue?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_69634.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                308,
+                381,
+                22,
+                33
+            ],
+            [
+                208,
+                400,
+                23,
+                50
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            155,
+            249,
+            379,
+            473
+        ]
+    },
+    {
+        "id": "0000000136",
+        "question": "Is the dog on the left or right side of the river?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the dog on the left or right side of the river?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_24031.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1850,
+                702,
+                19,
+                35
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1758,
+            665,
+            1982,
+            889
+        ]
+    },
+    {
+        "id": "0000000137",
+        "question": "Is the blue bench on the left or right side of the green door?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the blue bench on the left or right side of the green door?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_80084.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                578,
+                1001,
+                95,
+                96
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            526.0,
+            852.0,
+            794.0,
+            1120.0
+        ]
+    },
+    {
+        "id": "0000000138",
+        "question": "Is the dog on the left or right side of the bicycle?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the dog on the left or right side of the bicycle?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_3796.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                847,
+                1051,
+                59,
+                88
+            ],
+            [
+                239,
+                787,
+                67,
+                72
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            2008,
+            1276,
+            2232,
+            1500
+        ]
+    },
+    {
+        "id": "0000000139",
+        "question": "Is the blue truck on the left or right side of the white vehicle?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the blue truck on the left or right side of the white vehicle?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_23264.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1429,
+                688,
+                83,
+                35
+            ],
+            [
+                1193,
+                717,
+                80,
+                30
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1252,
+            499,
+            1476,
+            723
+        ]
+    },
+    {
+        "id": "0000000140",
+        "question": "Is the bucket on the left or right side of the plunger?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the bucket on the left or right side of the plunger?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_56362.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                254,
+                2150,
+                70,
+                92
+            ],
+            [
+                193,
+                2140,
+                27,
+                88
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "A",
+        "bbox": [
+            110,
+            2026,
+            334,
+            2250
+        ]
+    },
+    {
+        "id": "0000000141",
+        "question": "Is the green statue on the left or right side of the white statue?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the green statue on the left or right side of the white statue?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_64554.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1209,
+                1053,
+                28,
+                83
+            ],
+            [
+                35,
+                1078,
+                21,
+                55
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            27,
+            943,
+            251,
+            1167
+        ]
+    },
+    {
+        "id": "0000000142",
+        "question": "Is the man with green shorts on the left or right side of the blue boat?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the man with green shorts on the left or right side of the blue boat?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_31038.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                366,
+                248,
+                26,
+                61
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            301.0,
+            185.0,
+            569.0,
+            453.0
+        ]
+    },
+    {
+        "id": "0000000143",
+        "question": "Is the man with yellow cap on the left or right side of the lamp post?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the man with yellow cap on the left or right side of the lamp post?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_30441.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                26,
+                1355,
+                39,
+                121
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "B",
+        "bbox": [
+            0,
+            1280,
+            224,
+            1504
+        ]
+    },
+    {
+        "id": "0000000144",
+        "question": "Is the green handbag on the left or right side of the blue umbrella?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the green handbag on the left or right side of the blue umbrella?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_6887.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                629,
+                962,
+                38,
+                50
+            ],
+            [
+                1465,
+                872,
+                113,
+                81
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1895,
+            860,
+            2119,
+            1084
+        ]
+    },
+    {
+        "id": "0000000145",
+        "question": "Is the shopping cart on the left or right side of the dog?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the shopping cart on the left or right side of the dog?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_59351.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1518,
+                1015,
+                70,
+                70
+            ],
+            [
+                1676,
+                1047,
+                52,
+                47
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1392,
+            888,
+            1616,
+            1112
+        ]
+    },
+    {
+        "id": "0000000146",
+        "question": "Is the switch on the left or right side of the towel?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the switch on the left or right side of the towel?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_62287.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                339,
+                1062,
+                147,
+                219
+            ],
+            [
+                776,
+                890,
+                35,
+                51
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "A",
+        "bbox": [
+            749,
+            914,
+            973,
+            1138
+        ]
+    },
+    {
+        "id": "0000000147",
+        "question": "Is the silver vehicle on the left or right side of the red vehicle?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the silver vehicle on the left or right side of the red vehicle?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_34291.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                83,
+                89,
+                88,
+                40
+            ],
+            [
+                631,
+                16,
+                90,
+                38
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            0,
+            26,
+            224,
+            250
+        ]
+    },
+    {
+        "id": "0000000148",
+        "question": "Is the shovel on the left or right side of the house?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the shovel on the left or right side of the house?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_31784.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1487,
+                939,
+                125,
+                271
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1448,
+            860,
+            1672,
+            1084
+        ]
+    },
+    {
+        "id": "0000000149",
+        "question": "Is the yellow trash can on the left or right side of the motorcycle?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the yellow trash can on the left or right side of the motorcycle?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_3053.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1065,
+                1169,
+                71,
+                119
+            ],
+            [
+                517,
+                1158,
+                96,
+                93
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1086,
+            1082,
+            1310,
+            1306
+        ]
+    },
+    {
+        "id": "0000000150",
+        "question": "Is the suitcase on the left or right side of the river?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the suitcase on the left or right side of the river?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_36787.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                20,
+                760,
+                68,
+                117
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            0,
+            610,
+            224,
+            834
+        ]
+    },
+    {
+        "id": "0000000151",
+        "question": "Is the red chair on the left or right side of the road?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the red chair on the left or right side of the road?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_25678.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1456,
+                983,
+                17,
+                24
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1258.0,
+            824.0,
+            1526.0,
+            1092.0
+        ]
+    },
+    {
+        "id": "0000000152",
+        "question": "Is the bowl on the left or right side of the faucet?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the bowl on the left or right side of the faucet?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_51681.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                636,
+                619,
+                75,
+                91
+            ],
+            [
+                734,
+                656,
+                95,
+                42
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            633,
+            526,
+            857,
+            750
+        ]
+    },
+    {
+        "id": "0000000153",
+        "question": "Is the white truck on the left or right side of the red truck?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the white truck on the left or right side of the red truck?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_65804.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                2638,
+                618,
+                33,
+                18
+            ],
+            [
+                114,
+                736,
+                54,
+                22
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            2069,
+            554,
+            2293,
+            778
+        ]
+    },
+    {
+        "id": "0000000154",
+        "question": "Is the pillar box on the left or right side of the telephone booth?\n(A) right.\n(B) left.\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the pillar box on the left or right side of the telephone booth?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_62783.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                532,
+                1033,
+                43,
+                99
+            ],
+            [
+                794,
+                1073,
+                24,
+                57
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1029,
+            999,
+            1253,
+            1223
+        ]
+    },
+    {
+        "id": "0000000155",
+        "question": "Is the motorcyclist on the left or right side of the truck?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the motorcyclist on the left or right side of the truck?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_64142.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                194,
+                700,
+                25,
+                40
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            127,
+            526,
+            351,
+            750
+        ]
+    },
+    {
+        "id": "0000000156",
+        "question": "Is the baby carriage on the left or right side of the cone?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the baby carriage on the left or right side of the cone?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_24971.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                451,
+                1180,
+                27,
+                20
+            ],
+            [
+                313,
+                1189,
+                10,
+                15
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1880.0,
+            857.0,
+            2192.0,
+            1169.0
+        ]
+    },
+    {
+        "id": "0000000157",
+        "question": "Is the sky wheel on the left or right side of the person on the horse?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the sky wheel on the left or right side of the person on the horse?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_7626.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                2970,
+                869,
+                71,
+                116
+            ],
+            [
+                2515,
+                1021,
+                19,
+                24
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            2605.0,
+            797.0,
+            3007.0,
+            1199.0
+        ]
+    },
+    {
+        "id": "0000000158",
+        "question": "Is the pillar box on the left or right side of the man with the cane?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the pillar box on the left or right side of the man with the cane?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_58331.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                2069,
+                1127,
+                44,
+                83
+            ],
+            [
+                1701,
+                1136,
+                70,
+                161
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1978,
+            1026,
+            2202,
+            1250
+        ]
+    },
+    {
+        "id": "0000000159",
+        "question": "Is the motorcycle on the left or right side of the street?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the motorcycle on the left or right side of the street?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_57960.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1324,
+                1416,
+                32,
+                40
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1193,
+            1280,
+            1417,
+            1504
+        ]
+    },
+    {
+        "id": "0000000160",
+        "question": "Is the blue luggage on the left or right side of the bus?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the blue luggage on the left or right side of the bus?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_83235.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                2012,
+                909,
+                62,
+                47
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "B",
+        "bbox": [
+            1955,
+            749,
+            2179,
+            973
+        ]
+    },
+    {
+        "id": "0000000161",
+        "question": "Is the small red car on the left or right side of the baby carriage?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the small red car on the left or right side of the baby carriage?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_23575.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                675,
+                959,
+                50,
+                28
+            ],
+            [
+                837,
+                954,
+                39,
+                51
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1505,
+            888,
+            1729,
+            1112
+        ]
+    },
+    {
+        "id": "0000000162",
+        "question": "Is the woman with a backpack on the left or right side of the person with a beanie?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the woman with a backpack on the left or right side of the person with a beanie?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_24464.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1151,
+                1305,
+                28,
+                29
+            ],
+            [
+                1938,
+                1275,
+                26,
+                35
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1730,
+            1082,
+            1954,
+            1306
+        ]
+    },
+    {
+        "id": "0000000163",
+        "question": "Is the kid with black shirt on the left or right side of the kid with blue shirt?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the kid with black shirt on the left or right side of the kid with blue shirt?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_4953.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1195,
+                717,
+                33,
+                73
+            ],
+            [
+                1244,
+                746,
+                29,
+                82
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1083,
+            638,
+            1307,
+            862
+        ]
+    },
+    {
+        "id": "0000000164",
+        "question": "Is the yellow car on the left or right side of the pool?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the yellow car on the left or right side of the pool?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_65606.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                824,
+                1208,
+                32,
+                26
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "A",
+        "bbox": [
+            778.0,
+            1160.0,
+            1046.0,
+            1428.0
+        ]
+    },
+    {
+        "id": "0000000165",
+        "question": "Is the green bucket on the left or right side of the red tent?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the green bucket on the left or right side of the red tent?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_87051.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                46,
+                1039,
+                55,
+                45
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            14,
+            888,
+            238,
+            1112
+        ]
+    },
+    {
+        "id": "0000000166",
+        "question": "Is the blue bottle on the left or right side of the carton?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the blue bottle on the left or right side of the carton?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_45802.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                39,
+                967,
+                23,
+                53
+            ],
+            [
+                82,
+                976,
+                62,
+                38
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1983,
+            915,
+            2207,
+            1139
+        ]
+    },
+    {
+        "id": "0000000167",
+        "question": "Is the wheelchair on the left or right side of the lamp post?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the wheelchair on the left or right side of the lamp post?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_23298.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                169,
+                1048,
+                26,
+                27
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            127,
+            943,
+            351,
+            1167
+        ]
+    },
+    {
+        "id": "0000000168",
+        "question": "Is the dog on the left or right side of the blue bicycle?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the dog on the left or right side of the blue bicycle?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_69550.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                624,
+                1229,
+                15,
+                21
+            ],
+            [
+                569,
+                1206,
+                28,
+                47
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1076.0,
+            1739.0,
+            1478.0,
+            2141.0
+        ]
+    },
+    {
+        "id": "0000000169",
+        "question": "Is the keyboard on the left or right side of the guitar?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the keyboard on the left or right side of the guitar?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_61594.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1259,
+                751,
+                90,
+                15
+            ],
+            [
+                1445,
+                734,
+                36,
+                70
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1141,
+            665,
+            1365,
+            889
+        ]
+    },
+    {
+        "id": "0000000170",
+        "question": "Is the dog on the left or right side of the crosswalk?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the dog on the left or right side of the crosswalk?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_5613.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                2136,
+                1099,
+                76,
+                51
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1925,
+            1054,
+            2149,
+            1278
+        ]
+    },
+    {
+        "id": "0000000171",
+        "question": "Is the vehicle on the left or right side of the blue umbrella?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the vehicle on the left or right side of the blue umbrella?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_40977.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                627,
+                707,
+                41,
+                18
+            ],
+            [
+                989,
+                806,
+                23,
+                27
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            745,
+            638,
+            969,
+            862
+        ]
+    },
+    {
+        "id": "0000000172",
+        "question": "Is the steel ladder on the left or right side of the wagon?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the steel ladder on the left or right side of the wagon?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_79958.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1112,
+                686,
+                21,
+                47
+            ],
+            [
+                1345,
+                831,
+                65,
+                31
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "A",
+        "bbox": [
+            1341,
+            693,
+            1565,
+            917
+        ]
+    },
+    {
+        "id": "0000000173",
+        "question": "Is the red vehicle on the left or right side of the sculpture?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the red vehicle on the left or right side of the sculpture?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_5465.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1909,
+                610,
+                99,
+                33
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1814,
+            471,
+            2038,
+            695
+        ]
+    },
+    {
+        "id": "0000000174",
+        "question": "Is the slide on the left or right side of the life buoy?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the slide on the left or right side of the life buoy?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_77731.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1107,
+                693,
+                282,
+                149
+            ],
+            [
+                401,
+                738,
+                30,
+                35
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            972,
+            1138,
+            1196,
+            1362
+        ]
+    },
+    {
+        "id": "0000000175",
+        "question": "Is the green surfboard on the left or right side of the purple umbrella?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the green surfboard on the left or right side of the purple umbrella?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_29022.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                634,
+                606,
+                38,
+                31
+            ],
+            [
+                1746,
+                786,
+                69,
+                48
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "A",
+        "bbox": [
+            442.0,
+            463.0,
+            710.0,
+            731.0
+        ]
+    },
+    {
+        "id": "0000000176",
+        "question": "Is the broom on the left or right side of the folded chair?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the broom on the left or right side of the folded chair?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_71151.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                675,
+                723,
+                62,
+                227
+            ],
+            [
+                728,
+                760,
+                118,
+                215
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1680.0,
+            1074.0,
+            1948.0,
+            1342.0
+        ]
+    },
+    {
+        "id": "0000000177",
+        "question": "Is the soccer ball on the left or right side of the long bench?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the soccer ball on the left or right side of the long bench?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_49792.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1054,
+                1004,
+                15,
+                15
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            2063,
+            971,
+            2287,
+            1195
+        ]
+    },
+    {
+        "id": "0000000178",
+        "question": "Is the baby carriage on the left or right side of the cyclist?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the baby carriage on the left or right side of the cyclist?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_64257.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                678,
+                870,
+                32,
+                42
+            ],
+            [
+                1819,
+                868,
+                44,
+                26
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1643.0,
+            830.0,
+            1955.0,
+            1142.0
+        ]
+    },
+    {
+        "id": "0000000179",
+        "question": "Is the bucket on the left or right side of the cyclist?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the bucket on the left or right side of the cyclist?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_86732.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1904,
+                906,
+                46,
+                54
+            ],
+            [
+                882,
+                899,
+                22,
+                62
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "B",
+        "bbox": [
+            1866,
+            776,
+            2090,
+            1000
+        ]
+    },
+    {
+        "id": "0000000180",
+        "question": "Is the telephone booth on the left or right side of the yellow van?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the telephone booth on the left or right side of the yellow van?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_34785.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                904,
+                1165,
+                45,
+                46
+            ],
+            [
+                1014,
+                1195,
+                23,
+                51
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            808.0,
+            1102.0,
+            1076.0,
+            1370.0
+        ]
+    },
+    {
+        "id": "0000000181",
+        "question": "Is the red balloon above or below the white balloon?\n(A) below\n(B) above\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the red balloon above or below the white balloon?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_46221.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1593,
+                759,
+                24,
+                18
+            ],
+            [
+                1558,
+                714,
+                21,
+                23
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "A",
+        "bbox": [
+            1392,
+            665,
+            1616,
+            889
+        ]
+    },
+    {
+        "id": "0000000182",
+        "question": "Which one is closer to the camera, the black vehicle or the silver vehicle?\n(A) black vehicle\n(B) silver vehicle\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Which one is closer to the camera, the black vehicle or the silver vehicle?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_6531.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1391,
+                749,
+                58,
+                50
+            ],
+            [
+                1463,
+                712,
+                74,
+                39
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "A",
+        "bbox": [
+            1370.0,
+            657.0,
+            1638.0,
+            925.0
+        ]
+    },
+    {
+        "id": "0000000183",
+        "question": "Which one is closer to the camera, the water bottle or the vehicle?\n(A) water bottle\n(B) vehicle\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Which one is closer to the camera, the water bottle or the vehicle?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_3222.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                297,
+                885,
+                41,
+                87
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            240,
+            804,
+            464,
+            1028
+        ]
+    },
+    {
+        "id": "0000000184",
+        "question": "Is the scooter on the left or right side of the cyclist?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the scooter on the left or right side of the cyclist?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_33280.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                3535,
+                763,
+                62,
+                114
+            ],
+            [
+                487,
+                763,
+                46,
+                82
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1818.0,
+            1080.0,
+            2130.0,
+            1392.0
+        ]
+    },
+    {
+        "id": "0000000185",
+        "question": "Is the volleyball on the left or right side of the man with white cap?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the volleyball on the left or right side of the man with white cap?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_53377.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1417,
+                820,
+                23,
+                22
+            ],
+            [
+                1510,
+                666,
+                66,
+                176
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1308,
+            665,
+            1532,
+            889
+        ]
+    },
+    {
+        "id": "0000000186",
+        "question": "Is the blue mask on the left or right side of the black mask?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the blue mask on the left or right side of the black mask?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_7621.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                702,
+                387,
+                71,
+                101
+            ],
+            [
+                1457,
+                409,
+                86,
+                60
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            914,
+            332,
+            1138,
+            556
+        ]
+    },
+    {
+        "id": "0000000187",
+        "question": "Is the street lamp on the left or right side of the blue van?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the street lamp on the left or right side of the blue van?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_42676.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                932,
+                802,
+                23,
+                197
+            ],
+            [
+                1688,
+                888,
+                49,
+                31
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1533,
+            804,
+            1757,
+            1028
+        ]
+    },
+    {
+        "id": "0000000188",
+        "question": "Is the yellow umbrella on the left or right side of the pink umbrella?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the yellow umbrella on the left or right side of the pink umbrella?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_40555.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1166,
+                1060,
+                33,
+                31
+            ],
+            [
+                1227,
+                986,
+                31,
+                28
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1139,
+            971,
+            1363,
+            1195
+        ]
+    },
+    {
+        "id": "0000000189",
+        "question": "Is the red suitcase on the left or right side of the red stool?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the red suitcase on the left or right side of the red stool?",
+        "labels": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_57152.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                671,
+                978,
+                20,
+                25
+            ],
+            [
+                570,
+                980,
+                26,
+                29
+            ]
+        ],
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            55,
+            1276,
+            279,
+            1500
+        ]
+    },
+    {
+        "id": "0000000190",
+        "question": "Is the white chair on the left or right side of the street?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the white chair on the left or right side of the street?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "./data/vstar/images/relative_position/sa_78272.jpg",
+        "category": "relative_position",
+        "gt_bbox": [
+            [
+                1901,
+                1187,
+                92,
+                110
+            ]
+        ],
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1764,
+            1082,
+            1988,
+            1306
+        ]
+    }
+]

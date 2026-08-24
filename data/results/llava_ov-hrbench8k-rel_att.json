@@ -1,0 +1,5802 @@
+[
+    {
+        "id": "0000000000",
+        "question": "What is the number displayed above the entrance where the woman is standing?\n(A) 27B\n(B) 27D\n(C) 27E\n(D) 37B\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the number displayed above the entrance where the woman is standing?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0000.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1690.0,
+            845.0,
+            2150.0,
+            1305.0
+        ]
+    },
+    {
+        "id": "0000000004",
+        "question": "What is the color of the mailbox?\n(A) Blue\n(B) Green\n(C) Black\n(D) Red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the mailbox?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0004.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            3072,
+            2611,
+            3456,
+            2995
+        ]
+    },
+    {
+        "id": "0000000008",
+        "question": "Is the mailbox on the left or right side of the woman?\n(A) Right\n(B) Left\n(C) In front\n(D) Directly above\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Is the mailbox on the left or right side of the woman?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0008.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            2995.0,
+            2534.0,
+            3455.0,
+            2994.0
+        ]
+    },
+    {
+        "id": "0000000012",
+        "question": "What is written on the white board in front of the girl in purple shorts?\n(A) ELEVATE\n(B) ELEVATE.\n(C) ELVTE\n(D) CeVaY\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is written on the white board in front of the girl in purple shorts?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0012.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            3456,
+            3302,
+            3840,
+            3686
+        ]
+    },
+    {
+        "id": "0000000016",
+        "question": "What is the text written on the blue golf ball holder?\n(A) NEW MEXICO MUTUAL\n(B) MUTUAL INSURANCE\n(C) NEW MEXICO INSURANCE\n(D) NEW YORK MUTUAL\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the text written on the blue golf ball holder?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0016.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            4070,
+            3456,
+            4454,
+            3840
+        ]
+    },
+    {
+        "id": "0000000020",
+        "question": "What is the color of the golf ball holder?\n(A) Blue\n(B) Red\n(C) White\n(D) Black\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the golf ball holder?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0020.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            3532.0,
+            2995.0,
+            4146.0,
+            3609.0
+        ]
+    },
+    {
+        "id": "0000000024",
+        "question": "What is the license plate number of the car?\n(A) RK 879\n(B) RK 789\n(C) PK 879\n(D) RK 876\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the license plate number of the car?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0024.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            6796.0,
+            2953.0,
+            7332.0,
+            3489.0
+        ]
+    },
+    {
+        "id": "0000000028",
+        "question": "Which side of the car is the person sitting on?\n(A) Front (hood)\n(B) Passenger's side\n(C) Back (trunk)\n(D) Driver's side\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Which side of the car is the person sitting on?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0028.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            4626,
+            2522,
+            5010,
+            2906
+        ]
+    },
+    {
+        "id": "0000000032",
+        "question": "Where is the water bottle placed relative to the person in the image?\n(A) On the right side\n(B) Behind the person\n(C) On the left side\n(D) In front of the person\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Where is the water bottle placed relative to the person in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0032.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "B",
+        "bbox": [
+            4377,
+            4377,
+            4761,
+            4761
+        ]
+    },
+    {
+        "id": "0000000036",
+        "question": "Which brand is mentioned on the black rectangular device located at the left of the image?\n(A) Insignia\n(B) Samsung\n(C) Sony\n(D) Apple\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Which brand is mentioned on the black rectangular device located at the left of the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0036.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            5453.0,
+            1920.0,
+            5913.0,
+            2380.0
+        ]
+    },
+    {
+        "id": "0000000040",
+        "question": "What is the text written above the logo on the jacket's sleeve?\n(A) epio MIX\n(B) epig MIX\n(C) epoc MIX\n(D) epog MIX\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the text written above the logo on the jacket's sleeve?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0040.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            4300,
+            1843,
+            4684,
+            2227
+        ]
+    },
+    {
+        "id": "0000000044",
+        "question": "What type of gloves is the person in the background wearing?\n(A) White gloves\n(B) Blue gloves\n(C) Black gloves\n(D) Red gloves\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What type of gloves is the person in the background wearing?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0044.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            5836,
+            1689,
+            6220,
+            2073
+        ]
+    },
+    {
+        "id": "0000000048",
+        "question": "Where is the person standing in relation to the recycle bin?\n(A) In front of the recycle bin\n(B) To the right of the recycle bin\n(C) To the left of the recycle bin\n(D) Behind the recycle bin\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Where is the person standing in relation to the recycle bin?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0048.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "C",
+        "crop_answer": "A",
+        "bbox": [
+            5760,
+            2304,
+            6144,
+            2688
+        ]
+    },
+    {
+        "id": "0000000052",
+        "question": "What is the number written on the sign visible in the background of the image?\n(A) 08-26\n(B) 07-25\n(C) 08-28\n(D) 09-27\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the number written on the sign visible in the background of the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0052.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            2611,
+            2073,
+            2995,
+            2457
+        ]
+    },
+    {
+        "id": "0000000056",
+        "question": "What is the color of the sign in the image?\n(A) Yellow and white\n(B) White and red\n(C) Green and white\n(D) Yellow and green\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the sign in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0056.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            4684,
+            3072,
+            5068,
+            3456
+        ]
+    },
+    {
+        "id": "0000000060",
+        "question": "What is the color of the umbrella?\n(A) Blue\n(B) Green\n(C) Red\n(D) Black\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the umbrella?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0060.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "C",
+        "crop_answer": "A",
+        "bbox": [
+            2151.0,
+            3763.0,
+            2841.0,
+            4453.0
+        ]
+    },
+    {
+        "id": "0000000064",
+        "question": "What is the title of the framed poster visible in the image?\n(A) Ely Diocese\n(B) Ely Division\n(C) Ely Cathedral\n(D) Ely Diocess\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the title of the framed poster visible in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0064.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            1536,
+            7065,
+            1920,
+            7449
+        ]
+    },
+    {
+        "id": "0000000068",
+        "question": "What is the name of the barge on the left side of the image?\n(A) PETER LIND\n(B) PETER LING\n(C) PETER LEND\n(D) PETER LUND\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the name of the barge on the left side of the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0068.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            670,
+            4128,
+            1054,
+            4512
+        ]
+    },
+    {
+        "id": "0000000072",
+        "question": "What color is the neon \"OPEN\" sign hanging above the items for sale?\n(A) Red and blue\n(B) Blue and green\n(C) White and blue\n(D) Yellow and green\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What color is the neon \"OPEN\" sign hanging above the items for sale?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0072.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            5376,
+            1766,
+            5760,
+            2150
+        ]
+    },
+    {
+        "id": "0000000076",
+        "question": "What is written on the road sign directly below the American flag?\n(A) ONE WAY\n(B) ONE KIT\n(C) NO ENTRY\n(D) ONE KEY\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is written on the road sign directly below the American flag?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0076.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            614,
+            3379,
+            998,
+            3763
+        ]
+    },
+    {
+        "id": "0000000080",
+        "question": "What is the name or number written on the front of the train?\n(A) 460 112-6\n(B) 460 040-4\n(C) 460 042-4\n(D) 460 024-2\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the name or number written on the front of the train?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0080.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            4454,
+            2304,
+            4838,
+            2688
+        ]
+    },
+    {
+        "id": "0000000084",
+        "question": "How many dogs are being walked in the image?\n(A) Four\n(B) Two\n(C) Five\n(D) Three\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "How many dogs are being walked in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0084.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "counting",
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            5568,
+            4120,
+            5952,
+            4504
+        ]
+    },
+    {
+        "id": "0000000088",
+        "question": "What's color of the bike in the image?\n(A) Yellow\n(B) Black\n(C) Red\n(D) Blue\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What's color of the bike in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0088.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "C",
+        "crop_answer": "A",
+        "bbox": [
+            5799.0,
+            3438.0,
+            6259.0,
+            3898.0
+        ]
+    },
+    {
+        "id": "0000000092",
+        "question": "Tell me the shape of the signboard attached to the building?\n(A) Rectangular\n(B) Oval\n(C) Circular\n(D) Triangular\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Tell me the shape of the signboard attached to the building?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0092.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            3073,
+            2073,
+            3457,
+            2457
+        ]
+    },
+    {
+        "id": "0000000096",
+        "question": "What's the text written on the signboard in the image?\n(A) frankfurter botschaft\n(B) frankfurter botshaft\n(C) frankfurt botshaft\n(D) frankfurt botschaft\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What's the text written on the signboard in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0096.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            3145,
+            2217,
+            3529,
+            2601
+        ]
+    },
+    {
+        "id": "0000000100",
+        "question": "What's the relative position of the orange building compared to the cylindrical green building?\n(A) To the left\n(B) To the right\n(C) Directly in front\n(D) Behind\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What's the relative position of the orange building compared to the cylindrical green building?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0100.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            2282.0,
+            3007.0,
+            2742.0,
+            3467.0
+        ]
+    },
+    {
+        "id": "0000000104",
+        "question": "What is the name of the place mentioned on the signboard above the left door?\n(A) ABRI PATAUD\n(B) ABRI PATARD\n(C) ABRI PRATARD\n(D) ABRI PATEAU\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the name of the place mentioned on the signboard above the left door?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0104.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            5613,
+            2157,
+            5997,
+            2541
+        ]
+    },
+    {
+        "id": "0000000108",
+        "question": "What color is the backpack carried by the man wearing a yellow shirt?\n(A) Blue\n(B) Black\n(C) Green\n(D) Red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What color is the backpack carried by the man wearing a yellow shirt?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0108.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "B",
+        "crop_answer": "A",
+        "bbox": [
+            3678,
+            2096,
+            4062,
+            2480
+        ]
+    },
+    {
+        "id": "0000000112",
+        "question": "On which side of the man wearing a yellow shirt is the girl wearing a blue top sitting?\n(A) Left\n(B) Behind\n(C) Directly in front\n(D) Right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "On which side of the man wearing a yellow shirt is the girl wearing a blue top sitting?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0112.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "B",
+        "crop_answer": "D",
+        "bbox": [
+            3073,
+            2217,
+            3457,
+            2601
+        ]
+    },
+    {
+        "id": "0000000116",
+        "question": "What is the time shown on the clock?\n(A) Approximately 11:00\n(B) Approximately 12:00\n(C) Approximately 12:15\n(D) Approximately 11:10\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the time shown on the clock?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0116.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            2168,
+            1609,
+            2552,
+            1993
+        ]
+    },
+    {
+        "id": "0000000120",
+        "question": "Which direction is the river flowing relative to the clock tower?\n(A) To the right\n(B) Away from the clock tower\n(C) Towards the clock tower\n(D) To the left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Which direction is the river flowing relative to the clock tower?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0120.jpg",
+        "category": "cross",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            4141,
+            3588,
+            4525,
+            3972
+        ]
+    },
+    {
+        "id": "0000000124",
+        "question": "What's located in the middle of the water?\n(A) A small island with a tree\n(B) A small island with a gazebo\n(C) A small island with a statue\n(D) A small island with a bench\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What's located in the middle of the water?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0124.jpg",
+        "category": "cross",
+        "n_objects_required": "1",
+        "question_type": "single_localization",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            3840.0,
+            1982.0,
+            4300.0,
+            2442.0
+        ]
+    },
+    {
+        "id": "0000000128",
+        "question": "What is the speed limit indicated by the sign in the image?\n(A) 20 km/h\n(B) 30 km/h\n(C) 15 km/h\n(D) 25 km/h\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the speed limit indicated by the sign in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0128.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            230,
+            3456,
+            614,
+            3840
+        ]
+    },
+    {
+        "id": "0000000132",
+        "question": "What is the year inscribed on the sundial?\n(A) 1762\n(B) 1782\n(C) 1752\n(D) 1768\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the year inscribed on the sundial?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0132.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            548,
+            5006,
+            932,
+            5390
+        ]
+    },
+    {
+        "id": "0000000136",
+        "question": "What is the message written on the sign?\n(A) KHU VUC NGUY HIEM KHONG NHAY\n(B) KHU VUC NGUY HIEM KHONG NHAT\n(C) KHU VUC AN TOAN KHONG NHAY\n(D) KHU VUC NGUY HIEM KHONA NHAT\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the message written on the sign?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0136.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            6681,
+            1748,
+            7065,
+            2132
+        ]
+    },
+    {
+        "id": "0000000140",
+        "question": "What are the hazard numbers displayed on the left side storage container's label?\n(A) 1,3\n(B) 2,3\n(C) 1\n(D) 1,2\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What are the hazard numbers displayed on the left side storage container's label?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0140.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "D",
+        "crop_answer": "A",
+        "bbox": [
+            272,
+            6840,
+            656,
+            7224
+        ]
+    },
+    {
+        "id": "0000000144",
+        "question": "What is the color of the \"1\" on the left side hazard label of the storage container?\n(A) Yellow\n(B) Blue\n(C) Red\n(D) Green\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the \"1\" on the left side hazard label of the storage container?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0144.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            4171,
+            5822,
+            4555,
+            6206
+        ]
+    },
+    {
+        "id": "0000000148",
+        "question": "What's the color of the Surveillance camera?\n(A) Off-White\n(B) Blue\n(C) there is no Surveillance camera\n(D) Red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What's the color of the Surveillance camera?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0148.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            4839,
+            4255,
+            5223,
+            4639
+        ]
+    },
+    {
+        "id": "0000000152",
+        "question": "What's the text written on the sign attached to the wall of building?\n(A) Rue Saint-Paul\n(B) Rue Saint-Jean\n(C) Rue Sainte-Marie\n(D) Rue Saint-Pierre\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What's the text written on the sign attached to the wall of building?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0152.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            3988,
+            6516,
+            4372,
+            6900
+        ]
+    },
+    {
+        "id": "0000000156",
+        "question": "What's the color of the car?\n(A) Red\n(B) Black\n(C) Green\n(D) Yellow\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What's the color of the car?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0156.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            3028,
+            3068,
+            3412,
+            3452
+        ]
+    },
+    {
+        "id": "0000000160",
+        "question": "What color is the girl's shirt?\n(A) Pink\n(B) Blue\n(C) Yellow\n(D) White\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What color is the girl's shirt?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0160.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            2841,
+            3223,
+            3225,
+            3607
+        ]
+    },
+    {
+        "id": "0000000164",
+        "question": "What's color of the car?\n(A) White\n(B) Yellow\n(C) Pink\n(D) Blue\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What's color of the car?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0164.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            6874.0,
+            4467.0,
+            7410.0,
+            5003.0
+        ]
+    },
+    {
+        "id": "0000000168",
+        "question": "What's the primary color of the person's clothing in the image?\n(A) Blue\n(B) Yellow\n(C) Green\n(D) White\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What's the primary color of the person's clothing in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0168.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "B",
+        "crop_answer": "A",
+        "bbox": [
+            1075,
+            2602,
+            1459,
+            2986
+        ]
+    },
+    {
+        "id": "0000000172",
+        "question": "What's the color of the flag in the image?\n(A) Blue, white and red\n(B) Black and red\n(C) Black and white\n(D) Black, white and red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What's the color of the flag in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0172.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            5683,
+            2214,
+            6067,
+            2598
+        ]
+    },
+    {
+        "id": "0000000176",
+        "question": "What street is indicated by the sign on the pole near the center bottom of the image?\n(A) MICHIGAN\n(B) MICHIGUN\n(C) MACHIGAN\n(D) MACHLGUN\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What street is indicated by the sign on the pole near the center bottom of the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0176.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            2818,
+            5088,
+            3202,
+            5472
+        ]
+    },
+    {
+        "id": "0000000180",
+        "question": "What's the number written on the boat?\n(A) 15\n(B) 25\n(C) 10\n(D) 5\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What's the number written on the boat?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0180.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            2059,
+            4070,
+            2443,
+            4454
+        ]
+    },
+    {
+        "id": "0000000184",
+        "question": "What color is the shirt worn by the person in the image?\n(A) Blue\n(B) Red\n(C) Green\n(D) Yellow\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What color is the shirt worn by the person in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0184.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            3536.0,
+            5683.0,
+            4226.0,
+            6373.0
+        ]
+    },
+    {
+        "id": "0000000188",
+        "question": "What's color of the flag?\n(A) White\n(B) Yellow\n(C) Red\n(D) Blue\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What's color of the flag?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0188.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            3611,
+            5913,
+            3995,
+            6297
+        ]
+    },
+    {
+        "id": "0000000192",
+        "question": "What's the color of the uniform of the figurine on the shelf?\n(A) White\n(B) Blue\n(C) Green\n(D) Red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What's the color of the uniform of the figurine on the shelf?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0192.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            691,
+            2369,
+            1075,
+            2753
+        ]
+    },
+    {
+        "id": "0000000196",
+        "question": "What's the color of the visible vehicle in the image?\n(A) White\n(B) Red\n(C) Blue\n(D) Black\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What's the color of the visible vehicle in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0196.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1996,
+            2059,
+            2380,
+            2443
+        ]
+    },
+    {
+        "id": "0000000200",
+        "question": "What's the color of the climber's hat?\n(A) Red\n(B) Black\n(C) White\n(D) Blue\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What's the color of the climber's hat?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0200.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            3840,
+            2680,
+            4224,
+            3064
+        ]
+    },
+    {
+        "id": "0000000204",
+        "question": "What's the color of the trailer?\n(A) Orange\n(B) White\n(C) Blue\n(D) Black\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What's the color of the trailer?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0204.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "C",
+        "bbox": [
+            460,
+            4543,
+            844,
+            4927
+        ]
+    },
+    {
+        "id": "0000000208",
+        "question": "What's the phone number written on the boat?\n(A) 0905 87 38 38\n(B) 0905 87 36 38\n(C) 0905 87 39 38\n(D) 0905 87 38 28\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What's the phone number written on the boat?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0208.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1920,
+            2447,
+            2304,
+            2831
+        ]
+    },
+    {
+        "id": "0000000212",
+        "question": "What's the color of the motorcycle?\n(A) Red\n(B) White\n(C) Yellow\n(D) Green\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What's the color of the motorcycle?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0212.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            6374.0,
+            2293.0,
+            6834.0,
+            2753.0
+        ]
+    },
+    {
+        "id": "0000000216",
+        "question": "What is the title of the book displayed prominently on the stand?\n(A) Holy Bible\n(B) Hymnal\n(C) Book of Common Prayer\n(D) Winchester Psalter\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the title of the book displayed prominently on the stand?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0216.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "B",
+        "crop_answer": "A",
+        "bbox": [
+            3840,
+            3922,
+            4224,
+            4306
+        ]
+    },
+    {
+        "id": "0000000220",
+        "question": "What color are the flowers?\n(A) Purple\n(B) Red\n(C) Blue\n(D) Yellow\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What color are the flowers?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0220.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            4224,
+            4621,
+            4608,
+            5005
+        ]
+    },
+    {
+        "id": "0000000224",
+        "question": "What is the phone number listed on the building in the foreground?\n(A) 206 441 5000\n(B) 206 444 5000\n(C) 206 451 5000\n(D) 206 441 4000\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the phone number listed on the building in the foreground?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0224.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            3358,
+            4614,
+            3742,
+            4998
+        ]
+    },
+    {
+        "id": "0000000228",
+        "question": "What is the number written on the blue tag?\n(A) 23\n(B) 21\n(C) 32\n(D) 25\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the number written on the blue tag?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0228.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1305,
+            2602,
+            1689,
+            2986
+        ]
+    },
+    {
+        "id": "0000000232",
+        "question": "What is the registration number of the boat?\n(A) TN-01-00026\n(B) TN-02-00056\n(C) TN-01-00216\n(D) TN-03-00026\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the registration number of the boat?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0232.jpg",
+        "category": "single",
+        "n_objects_required": "multi",
+        "question_type": "counting",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            5606,
+            3456,
+            5990,
+            3840
+        ]
+    },
+    {
+        "id": "0000000236",
+        "question": "What is the color of the flag flying on the top of the boat?\n(A) Yellow, blue and red\n(B) Black, yellow and green\n(C) Blue, white and red\n(D) Green, white and red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the flag flying on the top of the boat?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0236.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            4224,
+            1515,
+            4608,
+            1899
+        ]
+    },
+    {
+        "id": "0000000240",
+        "question": "What is the model number of the train shown in the image?\n(A) 2001\n(B) 4005\n(C) 3001\n(D) 1002\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the model number of the train shown in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0240.jpg",
+        "category": "single",
+        "n_objects_required": "multi",
+        "question_type": "counting",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            3148,
+            3456,
+            3532,
+            3840
+        ]
+    },
+    {
+        "id": "0000000244",
+        "question": "What is the color of the shirt worn by the person in the image?\n(A) Blue\n(B) Black\n(C) Green\n(D) Red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the shirt worn by the person in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0244.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            4685.0,
+            2293.0,
+            5145.0,
+            2753.0
+        ]
+    },
+    {
+        "id": "0000000248",
+        "question": "What is written on the black and white sign above the parking garage entrance?\n(A) Public Parking\n(B) No Entry\n(C) Reserved Parking\n(D) Loading Zone\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is written on the black and white sign above the parking garage entrance?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0248.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1391,
+            4602,
+            1775,
+            4986
+        ]
+    },
+    {
+        "id": "0000000252",
+        "question": "What is the license plate number of the vehicle in the image?\n(A) V-223-LV\n(B) V-223-LW\n(C) V-322-LV\n(D) V-224-LV\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the license plate number of the vehicle in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0252.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            6912,
+            3379,
+            7296,
+            3763
+        ]
+    },
+    {
+        "id": "0000000256",
+        "question": "What is the position of the person relative to the car?\n(A) Top left\n(B) bottom right\n(C) Behind the car\n(D) On the right\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the position of the person relative to the car?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0256.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "C",
+        "crop_answer": "B",
+        "bbox": [
+            6144,
+            3534,
+            6528,
+            3918
+        ]
+    },
+    {
+        "id": "0000000260",
+        "question": "What is the color of the car in the image?\n(A) Black\n(B) Green\n(C) Red\n(D) No car in the image\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the car in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0260.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            538.0,
+            3923.0,
+            998.0,
+            4383.0
+        ]
+    },
+    {
+        "id": "0000000264",
+        "question": "What is the color of the pants worn by the person in the image?\n(A) Black\n(B) Blue\n(C) Red\n(D) No person in the image\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the pants worn by the person in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0264.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            1690.0,
+            2681.0,
+            2150.0,
+            3141.0
+        ]
+    },
+    {
+        "id": "0000000268",
+        "question": "What is the color of the flag?\n(A) Red, yellow and green\n(B) Red, white and green\n(C) Green, white and red\n(D) Blue, yellow and red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the flag?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0268.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            4954,
+            2716,
+            5338,
+            3100
+        ]
+    },
+    {
+        "id": "0000000272",
+        "question": "What is the color of the trash can?\n(A) Black\n(B) White\n(C) Yellow\n(D) Blue\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the trash can?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0272.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            0,
+            4861,
+            384,
+            5245
+        ]
+    },
+    {
+        "id": "0000000276",
+        "question": "What's the color of the dog?\n(A) Black and white\n(B) Pink\n(C) Yellow and green\n(D) Green and red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What's the color of the dog?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0276.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            6451.0,
+            4000.0,
+            6911.0,
+            4460.0
+        ]
+    },
+    {
+        "id": "0000000280",
+        "question": "What are the letters written on the green trash bin?\n(A) VP\n(B) VA\n(C) GP\n(D) VD\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What are the letters written on the green trash bin?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0280.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "B",
+        "crop_answer": "A",
+        "bbox": [
+            3686.0,
+            4233.0,
+            4146.0,
+            4693.0
+        ]
+    },
+    {
+        "id": "0000000284",
+        "question": "What direction arrows are shown on the black sign?\n(A) Two left arrows\n(B) Both left and right arrows\n(C) Two right arrows\n(D) No arrows\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What direction arrows are shown on the black sign?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0284.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            6528,
+            4310,
+            6912,
+            4694
+        ]
+    },
+    {
+        "id": "0000000288",
+        "question": "What text is written at the center of the black sign?\n(A) ISTRE.PULA\n(B) ISTRR.PUIA\n(C) ISPRS.PULV\n(D) ISPRS.PUSH\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What text is written at the center of the black sign?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0288.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            2534,
+            2913,
+            2918,
+            3297
+        ]
+    },
+    {
+        "id": "0000000292",
+        "question": "What's the number on the rectangular white sign?\n(A) 3\n(B) 8\n(C) 1\n(D) 5\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What's the number on the rectangular white sign?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0292.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            2420.0,
+            3147.0,
+            2956.0,
+            3683.0
+        ]
+    },
+    {
+        "id": "0000000296",
+        "question": "Tell me the text on the white building.\n(A) The text on the white building is \"DB\"\n(B) The text on the white building is \"CB\"\n(C) The text on the white building is \"DE\"\n(D) The text on the white building is \"AB\"\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Tell me the text on the white building.",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0296.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            2658,
+            2716,
+            3042,
+            3100
+        ]
+    },
+    {
+        "id": "0000000300",
+        "question": "Which building has a red and white striped antenna on its top?\n(A) The building with the Helaba logo\n(B) The building with the DB logo\n(C) The building with the Commerzbank logo\n(D) The building with the Deutsche Bank logo\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Which building has a red and white striped antenna on its top?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0300.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_localization",
+        "original_answer": "D",
+        "crop_answer": "A",
+        "bbox": [
+            3847.0,
+            909.0,
+            4307.0,
+            1369.0
+        ]
+    },
+    {
+        "id": "0000000304",
+        "question": "What is the material of the ceiling beams in the room?\n(A) Wood\n(B) Plastic\n(C) Stone\n(D) Metal\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the material of the ceiling beams in the room?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0304.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            6451,
+            196,
+            6835,
+            580
+        ]
+    },
+    {
+        "id": "0000000308",
+        "question": "Where is the small stone cairn located relative to the waterfall?\n(A) At the bottom right of the waterfall\n(B) To the left of the waterfall\n(C) In the middle of the waterfall\n(D) At the top of the waterfall\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Where is the small stone cairn located relative to the waterfall?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0308.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            4300,
+            3456,
+            4684,
+            3840
+        ]
+    },
+    {
+        "id": "0000000312",
+        "question": "What is hanging on the wall inside the house?\n(A) A piece of cloth\n(B) A hat\n(C) A clock\n(D) A picture frame\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is hanging on the wall inside the house?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0312.jpg",
+        "category": "cross",
+        "n_objects_required": "1",
+        "question_type": "single_localization",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            2150.0,
+            1594.0,
+            2610.0,
+            2054.0
+        ]
+    },
+    {
+        "id": "0000000316",
+        "question": "What is the object mounted on the wall in the background?\n(A) A notice\n(B) A mirror\n(C) A light\n(D) A clock\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the object mounted on the wall in the background?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0316.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_localization",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            2120,
+            2660,
+            2504,
+            3044
+        ]
+    },
+    {
+        "id": "0000000320",
+        "question": "What is the color of the cup?\n(A) Brown\n(B) Red\n(C) red\n(D) Blue\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the cup?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0320.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            303,
+            2742,
+            687,
+            3126
+        ]
+    },
+    {
+        "id": "0000000324",
+        "question": "What is the primary material of the cup lying on the ground?\n(A) Cardboard\n(B) Glass\n(C) Metal\n(D) Plastic\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the primary material of the cup lying on the ground?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0324.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            2780,
+            5105,
+            3164,
+            5489
+        ]
+    },
+    {
+        "id": "0000000328",
+        "question": "What is the object located in the center of the grassy area?\n(A) A statue\n(B) A tree\n(C) A rockery\n(D) A fountain\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the object located in the center of the grassy area?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0328.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_localization",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            4147,
+            3689,
+            4531,
+            4073
+        ]
+    },
+    {
+        "id": "0000000332",
+        "question": "What is the direction indicated on the sign pointing towards Zaragoza?\n(A) Straight\n(B) Right\n(C) Downward\n(D) Left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the direction indicated on the sign pointing towards Zaragoza?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0332.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "B",
+        "crop_answer": "A",
+        "bbox": [
+            4070,
+            1515,
+            4454,
+            1899
+        ]
+    },
+    {
+        "id": "0000000336",
+        "question": "What is the direction indicated on the sign pointing towards Aloc\u00e9n?\n(A) Left\n(B) Downward\n(C) Right\n(D) Straight\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the direction indicated on the sign pointing towards Aloc\u00e9n?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0336.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            4070,
+            1515,
+            4454,
+            1899
+        ]
+    },
+    {
+        "id": "0000000340",
+        "question": "What color is the car?\n(A) White\n(B) Blue\n(C) Black\n(D) Red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What color is the car?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0340.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            5299.0,
+            3303.0,
+            5989.0,
+            3993.0
+        ]
+    },
+    {
+        "id": "0000000344",
+        "question": "What is the speed limit indicated on the sign in the image?\n(A) 30 km/h\n(B) 20 km/h\n(C) 60 km/h\n(D) 40 km/h\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the speed limit indicated on the sign in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0344.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            6756,
+            6099,
+            7140,
+            6483
+        ]
+    },
+    {
+        "id": "0000000348",
+        "question": "What is the color of the flag?\n(A) Red\n(B) Black\n(C) White\n(D) Blue\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the flag?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0348.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            583,
+            2600,
+            967,
+            2984
+        ]
+    },
+    {
+        "id": "0000000352",
+        "question": "What is the name written on the boat?\n(A) GONDOLA\n(B) GENDOLA\n(C) GENDALA\n(D) GODOLA\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the name written on the boat?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0352.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            4241,
+            4023,
+            4625,
+            4407
+        ]
+    },
+    {
+        "id": "0000000356",
+        "question": "What is the speed limit indicated by the sign?\n(A) 30 km/h\n(B) 60 km/h\n(C) 50 km/h\n(D) 20 km/h\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the speed limit indicated by the sign?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0356.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            3764,
+            3919,
+            4148,
+            4303
+        ]
+    },
+    {
+        "id": "0000000360",
+        "question": "What is the name written on the front of the boat?\n(A) Freedom\n(B) Independence\n(C) Froodom\n(D) Liberty\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the name written on the front of the boat?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0360.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            3455,
+            5763,
+            3839,
+            6147
+        ]
+    },
+    {
+        "id": "0000000364",
+        "question": "What is the color of the flag?\n(A) Red and white\n(B) Green and red\n(C) Yellow and black\n(D) Blue and white\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the flag?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0364.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            5923.0,
+            3614.0,
+            6459.0,
+            4150.0
+        ]
+    },
+    {
+        "id": "0000000368",
+        "question": "What is the position of the Royal Albert Hall relative to the bus?\n(A) To the left of the bus\n(B) To the right of the bus\n(C) Directly behind the bus\n(D) In front of the bus\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the position of the Royal Albert Hall relative to the bus?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0368.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            5384,
+            2971,
+            5768,
+            3355
+        ]
+    },
+    {
+        "id": "0000000372",
+        "question": "Where are the houses located relative to the tea fields?\n(A) At the top right corner\n(B) In the middle of the tea fields\n(C) At the top left corner\n(D) In the bottom center\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Where are the houses located relative to the tea fields?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0372.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "D",
+        "bbox": [
+            7156,
+            984,
+            7540,
+            1368
+        ]
+    },
+    {
+        "id": "0000000376",
+        "question": "What is the relative position of the white truck compared to the trams in the image?\n(A) To the right of the trams\n(B) In top of the trams\n(C) To the left of the trams\n(D) Bottom of the trams\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the relative position of the white truck compared to the trams in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0376.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            5196,
+            2616,
+            5580,
+            3000
+        ]
+    },
+    {
+        "id": "0000000380",
+        "question": "What is the relative position of the red car compared to the black car?\n(A) To the right of the black car\n(B) To the left of the black car\n(C) Behind the black car\n(D) In front of the black car\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the relative position of the red car compared to the black car?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0380.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            4155,
+            6758,
+            4539,
+            7142
+        ]
+    },
+    {
+        "id": "0000000384",
+        "question": "What is the relative position of the pink banner compared to the green trash bin?\n(A) To the left and slightly behind the green trash bin\n(B) To the right and slightly in front of the green trash bin\n(C) To the left and slightly in front of the green trash bin\n(D) Directly above the green trash bin\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the relative position of the pink banner compared to the green trash bin?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0384.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            4006,
+            3872,
+            4390,
+            4256
+        ]
+    },
+    {
+        "id": "0000000388",
+        "question": "What is the relative position of the person in light brown hat compared to the person wearing pink shirt?\n(A) To the left of the person wearing the pink shirt\n(B) Directly in front of the person wearing pink shirt\n(C) To the right of the person wearing pink shirt\n(D) To the right and slightly behind the person wearing the pink shirt\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the relative position of the person in light brown hat compared to the person wearing pink shirt?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0388.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "D",
+        "crop_answer": "C",
+        "bbox": [
+            5760,
+            3456,
+            6144,
+            3840
+        ]
+    },
+    {
+        "id": "0000000392",
+        "question": "What is the relative position of the white car compared to the large white building?\n(A) To the left and behind the large white building\n(B) To the right and behind the large white building\n(C) To the right and in front of the large white building\n(D) To the left and in front of the large white building\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the relative position of the white car compared to the large white building?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0392.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            4716,
+            4052,
+            5100,
+            4436
+        ]
+    },
+    {
+        "id": "0000000396",
+        "question": "What is the relative position of the black motorcycle compared to the silver car?\n(A) To the left of the silver car\n(B) Behind the silver car\n(C) In front of the silver car\n(D) To the right of the silver car\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the relative position of the black motorcycle compared to the silver car?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0396.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            6634,
+            1715,
+            7018,
+            2099
+        ]
+    },
+    {
+        "id": "0000000400",
+        "question": "What is the color of the flag on the left side?\n(A) Black, red and yellow\n(B) Blue, white and red\n(C) Green, white and orange\n(D) Red, white and orange\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the flag on the left side?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0400.jpg",
+        "category": "cross",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1047.0,
+            2512.0,
+            1583.0,
+            3048.0
+        ]
+    },
+    {
+        "id": "0000000404",
+        "question": "What is the relative position of the small white building compared to the water?\n(A) To the right of the water\n(B) In front of the water\n(C) To the left of the water\n(D) Behind the water\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the relative position of the small white building compared to the water?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0404.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            6625,
+            3578,
+            7009,
+            3962
+        ]
+    },
+    {
+        "id": "0000000408",
+        "question": "How many computers are visible on the table?\n(A) Five computers\n(B) Two computers\n(C) Three computers\n(D) Four computers\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "How many computers are visible on the table?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0408.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "counting",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            3689,
+            2852,
+            4073,
+            3236
+        ]
+    },
+    {
+        "id": "0000000412",
+        "question": "What is the relative position of the American flag in the image?\n(A) To the left of the bear statue\n(B) To the right of the bear statue\n(C) Directly above the log\n(D) Near the center of the image\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the relative position of the American flag in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0412.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1075.0,
+            2150.0,
+            1535.0,
+            2610.0
+        ]
+    },
+    {
+        "id": "0000000416",
+        "question": "Where is the \"OPEN\" sign located in the image?\n(A) Near the center, under the roof\n(B) Above the entrance to the building\n(C) On the right side of the bear statue\n(D) On the left side of the bear statue\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Where is the \"OPEN\" sign located in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0416.jpg",
+        "category": "cross",
+        "n_objects_required": "1",
+        "question_type": "single_localization",
+        "original_answer": "C",
+        "crop_answer": "A",
+        "bbox": [
+            4301.0,
+            2074.0,
+            4761.0,
+            2534.0
+        ]
+    },
+    {
+        "id": "0000000420",
+        "question": "What is the position of the totem pole in relation to the bear statue?\n(A) To the left of the bear statue\n(B) In front of the bear statue\n(C) Behind the bear statue\n(D) To the right of the bear statue\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the position of the totem pole in relation to the bear statue?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0420.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            6604,
+            4147,
+            6988,
+            4531
+        ]
+    },
+    {
+        "id": "0000000424",
+        "question": "What is the direction of the overhead electric wires in relation to the train?\n(A) Parallel to the train\n(B) Diagonal to the train\n(C) Curved above the train\n(D) Perpendicular to the train\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the direction of the overhead electric wires in relation to the train?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0424.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            3993,
+            1536,
+            4377,
+            1920
+        ]
+    },
+    {
+        "id": "0000000428",
+        "question": "What is the relative position of the person in the red jacket compared to the large tree?\n(A) To the right of the large tree\n(B) Behind the large tree\n(C) In front of the large tree\n(D) To the left of the large tree\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the relative position of the person in the red jacket compared to the large tree?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0428.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            4288,
+            3745,
+            4672,
+            4129
+        ]
+    },
+    {
+        "id": "0000000432",
+        "question": "What type of structure is visible to the right of the image?\n(A) An elephant statue\n(B) A house\n(C) A car\n(D) A bridge\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What type of structure is visible to the right of the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0432.jpg",
+        "category": "cross",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            7219,
+            2525,
+            7603,
+            2909
+        ]
+    },
+    {
+        "id": "0000000436",
+        "question": "How many people are standing in front of the entrance of the building?\n(A) Four\n(B) Three\n(C) Five\n(D) Two\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "How many people are standing in front of the entrance of the building?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0436.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "counting",
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            2999,
+            7213,
+            3383,
+            7597
+        ]
+    },
+    {
+        "id": "0000000440",
+        "question": "Which tower is closer to the viewer, the left tower or the right tower?\n(A) The left tower\n(B) No tower here\n(C) The right tower\n(D) Both are equisdistant\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Which tower is closer to the viewer, the left tower or the right tower?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0440.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            3072,
+            4543,
+            3456,
+            4927
+        ]
+    },
+    {
+        "id": "0000000444",
+        "question": "What is the building behind the statue?\n(A) District of Columbia Court of Appeals\n(B) Capitol Building\n(C) White House\n(D) Supreme Court\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the building behind the statue?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0444.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            4548,
+            1893,
+            4932,
+            2277
+        ]
+    },
+    {
+        "id": "0000000448",
+        "question": "Where is the statue located in the image?\n(A) The statue is located on the right side of the image\n(B) The statue is located inside the colonnade\n(C) The statue is located in the center of the colonnade\n(D) The statue is located on the left side of the image\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Where is the statue located in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0448.jpg",
+        "category": "cross",
+        "n_objects_required": "1",
+        "question_type": "single_localization",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            6824,
+            5212,
+            7208,
+            5596
+        ]
+    },
+    {
+        "id": "0000000452",
+        "question": "What is the object directly to the right of the main entrance of the church?\n(A) A statue of a saint\n(B) A lamp post\n(C) A dog\n(D) A window\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the object directly to the right of the main entrance of the church?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0452.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "B",
+        "crop_answer": "A",
+        "bbox": [
+            3868,
+            3899,
+            4252,
+            4283
+        ]
+    },
+    {
+        "id": "0000000456",
+        "question": "In which direction is the child in the foreground running on the bridge?\n(A) Away from the camera\n(B) Sideways\n(C) Towards the camera\n(D) No child in the image\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "In which direction is the child in the foreground running on the bridge?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0456.jpg",
+        "category": "cross",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            6912,
+            4310,
+            7296,
+            4694
+        ]
+    },
+    {
+        "id": "0000000460",
+        "question": "What is the relative position of the person compared to the building?\n(A) The person is located to the right of the building\n(B) No person in the image\n(C) The person is in front of the building\n(D) The person is located to the left of the building\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the relative position of the person compared to the building?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0460.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "B",
+        "crop_answer": "C",
+        "bbox": [
+            6681.0,
+            2448.0,
+            7141.0,
+            2908.0
+        ]
+    },
+    {
+        "id": "0000000464",
+        "question": "What is located to the right of the main house in the image?\n(A) A smaller building\n(B) A large tree\n(C) A car\n(D) A boat\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is located to the right of the main house in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0464.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            4454,
+            3456,
+            4838,
+            3840
+        ]
+    },
+    {
+        "id": "0000000468",
+        "question": "Where is the clock located in the room?\n(A) On the wall to the right of the main seating area\n(B) Above the main seating area\n(C) On the wall to the left of the main seating area\n(D) No clock in the room\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Where is the clock located in the room?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0468.jpg",
+        "category": "cross",
+        "n_objects_required": "1",
+        "question_type": "single_localization",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            6297,
+            2136,
+            6681,
+            2520
+        ]
+    },
+    {
+        "id": "0000000472",
+        "question": "What is the relative position of the component labeled \"Sony\" compared to the component labeled \"Mavica\"?\n(A) Right\n(B) Left\n(C) Behind\n(D) Above\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the relative position of the component labeled \"Sony\" compared to the component labeled \"Mavica\"?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0472.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            5667.0,
+            2915.0,
+            6127.0,
+            3375.0
+        ]
+    },
+    {
+        "id": "0000000476",
+        "question": "What is written on the parachute?\n(A) SWING\n(B) SPRING\n(C) SWIRL\n(D) SWOOP\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is written on the parachute?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0476.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            4915,
+            2525,
+            5299,
+            2909
+        ]
+    },
+    {
+        "id": "0000000480",
+        "question": "What is written on the parachute?\n(A) SWIRL\n(B) SPRING\n(C) SWOOP\n(D) SWING\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is written on the parachute?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0480.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "D",
+        "crop_answer": "A",
+        "bbox": [
+            4761,
+            2447,
+            5145,
+            2831
+        ]
+    },
+    {
+        "id": "0000000484",
+        "question": "What is written on the parachute?\n(A) SWOOP\n(B) SWIRL\n(C) SWING\n(D) SPRING\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is written on the parachute?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0484.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            4761,
+            2447,
+            5145,
+            2831
+        ]
+    },
+    {
+        "id": "0000000488",
+        "question": "What is written on the parachute?\n(A) SPRING\n(B) SWOOP\n(C) SWING\n(D) SWIRL\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is written on the parachute?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0488.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            4761,
+            2447,
+            5145,
+            2831
+        ]
+    },
+    {
+        "id": "0000000492",
+        "question": "What word is visible on the suitcase?\n(A) Dally\n(B) Dolly\n(C) Rally\n(D) Daily\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What word is visible on the suitcase?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0492.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            3916,
+            3922,
+            4300,
+            4306
+        ]
+    },
+    {
+        "id": "0000000496",
+        "question": "What word is visible on the suitcase?\n(A) Dolly\n(B) Dally\n(C) Daily\n(D) Rally\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What word is visible on the suitcase?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0496.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            3916,
+            3922,
+            4300,
+            4306
+        ]
+    },
+    {
+        "id": "0000000500",
+        "question": "What word is written on the hang glider?\n(A) Windy\n(B) Sunny\n(C) Stormy\n(D) Cloudy\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What word is written on the hang glider?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0500.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            2765.0,
+            1749.0,
+            3225.0,
+            2209.0
+        ]
+    },
+    {
+        "id": "0000000504",
+        "question": "What word is written on the hang glider?\n(A) Cloudy\n(B) Windy\n(C) Stormy\n(D) Sunny\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What word is written on the hang glider?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0504.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "D",
+        "crop_answer": "A",
+        "bbox": [
+            2688.0,
+            1749.0,
+            3148.0,
+            2209.0
+        ]
+    },
+    {
+        "id": "0000000508",
+        "question": "What word is written on the hang glider?\n(A) Sunny\n(B) Stormy\n(C) Cloudy\n(D) Windy\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What word is written on the hang glider?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0508.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "D",
+        "crop_answer": "A",
+        "bbox": [
+            2764,
+            1826,
+            3148,
+            2210
+        ]
+    },
+    {
+        "id": "0000000512",
+        "question": "What word is written on the hang glider?\n(A) Stormy\n(B) Cloudy\n(C) Windy\n(D) Sunny\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What word is written on the hang glider?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0512.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            2995,
+            1904,
+            3379,
+            2288
+        ]
+    },
+    {
+        "id": "0000000516",
+        "question": "What is the license plate number of the car?\n(A) 217722-ROMA\n(B) 217722-ROM\n(C) 21722-ROMA\n(D) 217722-RMA\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the license plate number of the car?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0516.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            3072,
+            3689,
+            3456,
+            4073
+        ]
+    },
+    {
+        "id": "0000000520",
+        "question": "Where is the bird positioned in relation to the car?\n(A) To the left side on the ground in front of the car\n(B) To the right side of the car\n(C) Behind the car\n(D) On top of the car\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Where is the bird positioned in relation to the car?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0520.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            460,
+            4388,
+            844,
+            4772
+        ]
+    },
+    {
+        "id": "0000000524",
+        "question": "What is written inside the red rectangle on the sign?\n(A) Muzium Tekstil Negara, National Textile Museum\n(B) Muzium Kesenian Negara, National Art Museum\n(C) Muzium Tekstil Negara, National Music Museum\n(D) Muzium Kebudayaan Negara, National Culture Museum\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is written inside the red rectangle on the sign?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0524.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            3532,
+            4155,
+            3916,
+            4539
+        ]
+    },
+    {
+        "id": "0000000528",
+        "question": "What is written inside the red rectangle on the sign?\n(A) AGRO BANK\n(B) AGRT BANK\n(C) AGRA BANK\n(D) AGRC BANK\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is written inside the red rectangle on the sign?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0528.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            1920.0,
+            429.0,
+            2380.0,
+            889.0
+        ]
+    },
+    {
+        "id": "0000000532",
+        "question": "Which direction is the taller white building in relation to the National Textile Museum?\n(A) Right\n(B) Behind\n(C) Above\n(D) Left\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Which direction is the taller white building in relation to the National Textile Museum?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0532.jpg",
+        "category": "cross",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            6528,
+            1593,
+            6912,
+            1977
+        ]
+    },
+    {
+        "id": "0000000536",
+        "question": "What word is written on the building to the left in the image?\n(A) family\n(B) house\n(C) office\n(D) five\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What word is written on the building to the left in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0536.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "D",
+        "crop_answer": "A",
+        "bbox": [
+            1459,
+            2369,
+            1843,
+            2753
+        ]
+    },
+    {
+        "id": "0000000540",
+        "question": "What color is the car located to the right of the orange car in the image?\n(A) Yellow\n(B) Black\n(C) Blue\n(D) Red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What color is the car located to the right of the orange car in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0540.jpg",
+        "category": "cross",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1843,
+            1904,
+            2227,
+            2288
+        ]
+    },
+    {
+        "id": "0000000544",
+        "question": "What is the object placed directly in front of the bench on the left side of the image?\n(A) bicycle\n(B) scooter\n(C) trash can\n(D) car\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the object placed directly in front of the bench on the left side of the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0544.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1843,
+            3456,
+            2227,
+            3840
+        ]
+    },
+    {
+        "id": "0000000548",
+        "question": "How many people are seated at the table on the right side of the image where a woman in a striped shirt is standing?\n(A) Three people\n(B) Five people\n(C) Two people\n(D) Four people\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "How many people are seated at the table on the right side of the image where a woman in a striped shirt is standing?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0548.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "counting",
+        "original_answer": "C",
+        "crop_answer": "A",
+        "bbox": [
+            6604,
+            3844,
+            6988,
+            4228
+        ]
+    },
+    {
+        "id": "0000000552",
+        "question": "What object can be seen inside the partially built brick structure?\n(A) A wooden box with flowers\n(B) A dog\n(C) A metal chair\n(D) A plastic bag\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What object can be seen inside the partially built brick structure?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0552.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "object_identification",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            4032.0,
+            3070.0,
+            4568.0,
+            3606.0
+        ]
+    },
+    {
+        "id": "0000000556",
+        "question": "What is the position of the chair relative to the bicycles?\n(A) To the left of the bicycles\n(B) Behind the bicycles\n(C) To the right of the bicycles\n(D) In front of the bicycles\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the position of the chair relative to the bicycles?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0556.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            4046.0,
+            6700.0,
+            4582.0,
+            7236.0
+        ]
+    },
+    {
+        "id": "0000000560",
+        "question": "How many bicycles are visible near the building's entrance?\n(A) Three\n(B) One\n(C) Two\n(D) Four\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "How many bicycles are visible near the building's entrance?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0560.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "counting",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            6065,
+            6445,
+            6449,
+            6829
+        ]
+    },
+    {
+        "id": "0000000564",
+        "question": "What is the position of the car relative to the statue of lion?\n(A) To the left behind of statue of lion\n(B) In front of the statue of lion\n(C) Behind the statue of lion\n(D) To the right behind of statue of lion\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the position of the car relative to the statue of lion?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0564.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "B",
+        "bbox": [
+            691,
+            3922,
+            1075,
+            4306
+        ]
+    },
+    {
+        "id": "0000000568",
+        "question": "What is the position of the car relative to the central tower of the building?\n(A) Left\n(B) Right\n(C) In front of the building\n(D) Behind the building\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the position of the car relative to the central tower of the building?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0568.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "C",
+        "bbox": [
+            691,
+            3922,
+            1075,
+            4306
+        ]
+    },
+    {
+        "id": "0000000572",
+        "question": "What is the primary function of the object in the red circle?\n(A) To hold and dispense water for drinking\n(B) To store chemicals for laboratory use\n(C) To serve as a container for cooking oil\n(D) To be used as a decorative item\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the primary function of the object in the red circle?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0572.jpg",
+        "category": "cross",
+        "n_objects_required": "?",
+        "question_type": "other",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            5145,
+            4300,
+            5529,
+            4684
+        ]
+    },
+    {
+        "id": "0000000576",
+        "question": "What is the purpose of the label in the red circle?\n(A) The label indicates that consumers can get a refund of 10 cents if they return the bottle to a recycling center in California\n(B) The label indicates a special tax that applies only to this brand of water in California\n(C) The label is a discount coupon for purchasing the bottle\n(D) The label indicates that the bottle costs an extra 10 cents in California\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the purpose of the label in the red circle?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0576.jpg",
+        "category": "cross",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            5145,
+            4300,
+            5529,
+            4684
+        ]
+    },
+    {
+        "id": "0000000580",
+        "question": "What does the label in the red circle signify?\n(A) The manufacturer assures the quality of the product and may offer a refund or relpacement if the consumer is not satisfied\n(B) The label indicates that the water is 100% pure with no additives\n(C) The label guarantees that the bottle will not leak\n(D) The bottle is made from 100% recycled materials\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What does the label in the red circle signify?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0580.jpg",
+        "category": "cross",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "B",
+        "crop_answer": "A",
+        "bbox": [
+            5145,
+            4300,
+            5529,
+            4684
+        ]
+    },
+    {
+        "id": "0000000584",
+        "question": "What does the Chinese text in the red rectangle translate to in English?\n(A) Tong Fuk Nam Trading\n(B) Hong Kong Market\n(C) Dragon Street Bazaar\n(D) Happy Fortune Shop\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What does the Chinese text in the red rectangle translate to in English?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0584.jpg",
+        "category": "cross",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            844,
+            3686,
+            1228,
+            4070
+        ]
+    },
+    {
+        "id": "0000000588",
+        "question": "On the provided map, which two numbered locations belong to the same country?\n(A) Locations 1 and 4\n(B) Locations 1 and 2\n(C) Locations 3 and 4\n(D) Locations 2 and 3\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "On the provided map, which two numbered locations belong to the same country?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0588.jpg",
+        "category": "cross",
+        "n_objects_required": "?",
+        "question_type": "other",
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            5146.0,
+            2251.0,
+            5606.0,
+            2711.0
+        ]
+    },
+    {
+        "id": "0000000592",
+        "question": "On the provided map, which two numbered locations belong to the same country?\n(A) Locations 1 and 2\n(B) Locations 2 and 4\n(C) Locations 3 and 4\n(D) Locations 1 and 4\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "On the provided map, which two numbered locations belong to the same country?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0592.jpg",
+        "category": "cross",
+        "n_objects_required": "?",
+        "question_type": "other",
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            5229,
+            2515,
+            5613,
+            2899
+        ]
+    },
+    {
+        "id": "0000000596",
+        "question": "On the provided map, which two numbered locations belong to the same country?\n(A) Locations 1 and 2\n(B) Locations 3 and 4\n(C) Locations 1 and 4\n(D) Locations 2 and 4\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "On the provided map, which two numbered locations belong to the same country?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0596.jpg",
+        "category": "cross",
+        "n_objects_required": "?",
+        "question_type": "other",
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            5229,
+            2515,
+            5613,
+            2899
+        ]
+    },
+    {
+        "id": "0000000600",
+        "question": "On the provided map, which two numbered locations belong to the same country?\n(A) Locations 1 and 4\n(B) Locations 3 and 4\n(C) Locations 1 and 2\n(D) Locations 2 and 3\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "On the provided map, which two numbered locations belong to the same country?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0600.jpg",
+        "category": "cross",
+        "n_objects_required": "?",
+        "question_type": "other",
+        "original_answer": "C",
+        "crop_answer": "D",
+        "bbox": [
+            5229,
+            2515,
+            5613,
+            2899
+        ]
+    },
+    {
+        "id": "0000000604",
+        "question": "On the provided map, which two numbered locations belong to the same country?\n(A) Locations 1 and 2\n(B) Locations 2 and 3\n(C) Locations 2 and 4\n(D) Locations 1 and 3\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "On the provided map, which two numbered locations belong to the same country?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0604.jpg",
+        "category": "cross",
+        "n_objects_required": "?",
+        "question_type": "other",
+        "original_answer": "A",
+        "crop_answer": "B",
+        "bbox": [
+            3990.0,
+            1082.0,
+            4450.0,
+            1542.0
+        ]
+    },
+    {
+        "id": "0000000608",
+        "question": "On the provided map, which two numbered locations belong to the same country?\n(A) Locations 1 and 2\n(B) Locations 2 and 4\n(C) Locations 2 and 3\n(D) Locations 1 and 3\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "On the provided map, which two numbered locations belong to the same country?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0608.jpg",
+        "category": "cross",
+        "n_objects_required": "?",
+        "question_type": "other",
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            3993,
+            1362,
+            4377,
+            1746
+        ]
+    },
+    {
+        "id": "0000000612",
+        "question": "On the provided map, which two numbered locations belong to the same country?\n(A) Locations 1 and 2\n(B) Locations 1 and 3\n(C) Locations 2 and 3\n(D) Locations 2 and 4\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "On the provided map, which two numbered locations belong to the same country?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0612.jpg",
+        "category": "cross",
+        "n_objects_required": "?",
+        "question_type": "other",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            3717,
+            947,
+            4101,
+            1331
+        ]
+    },
+    {
+        "id": "0000000616",
+        "question": "On the provided map, which two numbered locations belong to the same country?\n(A) Locations 1 and 4\n(B) Locations 1 and 3\n(C) Locations 2 and 4\n(D) Locations 2 and 3\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "On the provided map, which two numbered locations belong to the same country?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0616.jpg",
+        "category": "cross",
+        "n_objects_required": "?",
+        "question_type": "other",
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            3924,
+            1362,
+            4308,
+            1746
+        ]
+    },
+    {
+        "id": "0000000620",
+        "question": "On the provided map, which two numbered locations belong to the same country?\n(A) Locations 1 and 4\n(B) Locations 1 and 3\n(C) Locations 2 and 4\n(D) Locations 1 and 2\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "On the provided map, which two numbered locations belong to the same country?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0620.jpg",
+        "category": "cross",
+        "n_objects_required": "?",
+        "question_type": "other",
+        "original_answer": "D",
+        "crop_answer": "A",
+        "bbox": [
+            1703.0,
+            1631.0,
+            2239.0,
+            2167.0
+        ]
+    },
+    {
+        "id": "0000000624",
+        "question": "On the provided map, which two numbered locations belong to the same country?\n(A) Locations 1 and 2\n(B) Locations 2 and 3\n(C) Locations 2 and 4\n(D) Locations 1 and 3\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "On the provided map, which two numbered locations belong to the same country?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0624.jpg",
+        "category": "cross",
+        "n_objects_required": "?",
+        "question_type": "other",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            2056,
+            947,
+            2440,
+            1331
+        ]
+    },
+    {
+        "id": "0000000628",
+        "question": "On the provided map, which two numbered locations belong to the same country?\n(A) Locations 1 and 3\n(B) Locations 1 and 2\n(C) Locations 2 and 3\n(D) Locations 2 and 4\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "On the provided map, which two numbered locations belong to the same country?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0628.jpg",
+        "category": "cross",
+        "n_objects_required": "?",
+        "question_type": "other",
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1634.0,
+            1769.0,
+            2170.0,
+            2305.0
+        ]
+    },
+    {
+        "id": "0000000632",
+        "question": "On the provided map, which two numbered locations belong to the same country?\n(A) Locations 1 and 3\n(B) Locations 2 and 4\n(C) Locations 2 and 3\n(D) Locations 1 and 4\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "On the provided map, which two numbered locations belong to the same country?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0632.jpg",
+        "category": "cross",
+        "n_objects_required": "?",
+        "question_type": "other",
+        "original_answer": "C",
+        "crop_answer": "A",
+        "bbox": [
+            1572,
+            1845,
+            1956,
+            2229
+        ]
+    },
+    {
+        "id": "0000000636",
+        "question": "Which president's face is highlighted in the red rectangle on Mount Rushmore?\n(A) George Washington\n(B) Theodore Roosevelt\n(C) Thomas Jefferson\n(D) Abraham Lincoln\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Which president's face is highlighted in the red rectangle on Mount Rushmore?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0636.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "object_identification",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            3221,
+            1359,
+            3605,
+            1743
+        ]
+    },
+    {
+        "id": "0000000640",
+        "question": "Which president's face is highlighted in the red rectangle on Mount Rushmore?\n(A) Thomas Jefferson\n(B) Abraham Lincoln\n(C) Theodore Roosevelt\n(D) George Washington\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Which president's face is highlighted in the red rectangle on Mount Rushmore?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0640.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "object_identification",
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            3609,
+            1747,
+            3993,
+            2131
+        ]
+    },
+    {
+        "id": "0000000644",
+        "question": "Which president's face is highlighted in the red rectangle on Mount Rushmore?\n(A) Theodore Roosevelt\n(B) Abraham Lincoln\n(C) Thomas Jefferson\n(D) George Washington\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Which president's face is highlighted in the red rectangle on Mount Rushmore?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0644.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "object_identification",
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            4695,
+            2057,
+            5079,
+            2441
+        ]
+    },
+    {
+        "id": "0000000648",
+        "question": "Which president's face is highlighted in the red rectangle on Mount Rushmore?\n(A) Abraham Lincoln\n(B) Theodore Roosevelt\n(C) Thomas Jefferson\n(D) George Washington\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Which president's face is highlighted in the red rectangle on Mount Rushmore?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0648.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "object_identification",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            4850,
+            1980,
+            5234,
+            2364
+        ]
+    },
+    {
+        "id": "0000000652",
+        "question": "Which president's face is highlighted in the red rectangle on Mount Rushmore?\n(A) George Washington\n(B) Theodore Roosevelt\n(C) Thomas Jefferson\n(D) Abraham Lincoln\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Which president's face is highlighted in the red rectangle on Mount Rushmore?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0652.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "object_identification",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            3997.0,
+            1825.0,
+            4457.0,
+            2285.0
+        ]
+    },
+    {
+        "id": "0000000656",
+        "question": "Which president's face is highlighted in the red rectangle on Mount Rushmore?\n(A) Thomas Jefferson\n(B) Abraham Lincoln\n(C) George Washington\n(D) Theodore Roosevelt\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Which president's face is highlighted in the red rectangle on Mount Rushmore?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0656.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "object_identification",
+        "original_answer": "B",
+        "crop_answer": "C",
+        "bbox": [
+            4540,
+            1747,
+            4924,
+            2131
+        ]
+    },
+    {
+        "id": "0000000660",
+        "question": "Which president's face is highlighted in the red rectangle on Mount Rushmore?\n(A) Theodore Roosevelt\n(B) Abraham Lincoln\n(C) Thomas Jefferson\n(D) George Washington\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Which president's face is highlighted in the red rectangle on Mount Rushmore?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0660.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "object_identification",
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            4152,
+            1669,
+            4536,
+            2053
+        ]
+    },
+    {
+        "id": "0000000664",
+        "question": "Which president's face is highlighted in the red rectangle on Mount Rushmore?\n(A) Abraham Lincoln\n(B) George Washington\n(C) Theodore Roosevelt\n(D) Thomas Jefferson\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Which president's face is highlighted in the red rectangle on Mount Rushmore?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0664.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "object_identification",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            4074,
+            1902,
+            4458,
+            2286
+        ]
+    },
+    {
+        "id": "0000000668",
+        "question": "What is the sum of the sales for Item 1 and Item 6?\n(A) 97\n(B) 94\n(C) 95\n(D) 96\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the sum of the sales for Item 1 and Item 6?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0668.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "calculation",
+        "original_answer": "D",
+        "crop_answer": "B",
+        "bbox": [
+            1488,
+            4428,
+            1872,
+            4812
+        ]
+    },
+    {
+        "id": "0000000672",
+        "question": "What is the average sales of Item 10 and Item 15?\n(A) 6\n(B) 15\n(C) 9\n(D) 12\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the average sales of Item 10 and Item 15?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0672.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "calculation",
+        "original_answer": "C",
+        "crop_answer": "D",
+        "bbox": [
+            3808,
+            4269,
+            4192,
+            4653
+        ]
+    },
+    {
+        "id": "0000000676",
+        "question": "What is the sum of the sales for Item 1 and Item 6?\n(A) 97\n(B) 96\n(C) 95\n(D) 94\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the sum of the sales for Item 1 and Item 6?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0676.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "calculation",
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1088,
+            4428,
+            1472,
+            4812
+        ]
+    },
+    {
+        "id": "0000000680",
+        "question": "What is the average sales of Item 10 and Item 15?\n(A) 6\n(B) 9\n(C) 12\n(D) 15\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the average sales of Item 10 and Item 15?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0680.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "calculation",
+        "original_answer": "A",
+        "crop_answer": "B",
+        "bbox": [
+            5248,
+            4269,
+            5632,
+            4653
+        ]
+    },
+    {
+        "id": "0000000684",
+        "question": "What is the sum of the sales for Item 1 and Item 6?\n(A) 97\n(B) 94\n(C) 96\n(D) 95\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the sum of the sales for Item 1 and Item 6?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0684.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "calculation",
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            1568,
+            4269,
+            1952,
+            4653
+        ]
+    },
+    {
+        "id": "0000000688",
+        "question": "What is the average sales of Item 10 and Item 15?\n(A) 6\n(B) 15\n(C) 9\n(D) 12\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the average sales of Item 10 and Item 15?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0688.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "calculation",
+        "original_answer": "D",
+        "crop_answer": "A",
+        "bbox": [
+            2848,
+            4269,
+            3232,
+            4653
+        ]
+    },
+    {
+        "id": "0000000692",
+        "question": "What is the sum of the sales for Item 1 and Item 6?\n(A) 97\n(B) 96\n(C) 95\n(D) 94\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the sum of the sales for Item 1 and Item 6?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0692.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "calculation",
+        "original_answer": "B",
+        "crop_answer": "A",
+        "bbox": [
+            1328,
+            4611,
+            1712,
+            4995
+        ]
+    },
+    {
+        "id": "0000000696",
+        "question": "What is the average sales of Item 10 and Item 15?\n(A) 6\n(B) 15\n(C) 9\n(D) 12\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the average sales of Item 10 and Item 15?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0696.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "calculation",
+        "original_answer": "A",
+        "crop_answer": "D",
+        "bbox": [
+            3008,
+            4531,
+            3392,
+            4915
+        ]
+    },
+    {
+        "id": "0000000700",
+        "question": "What is the sum of the sales for Item 1 and Item 6?\n(A) 97\n(B) 94\n(C) 95\n(D) 96\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the sum of the sales for Item 1 and Item 6?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0700.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "calculation",
+        "original_answer": "B",
+        "crop_answer": "D",
+        "bbox": [
+            1728,
+            4326,
+            2112,
+            4710
+        ]
+    },
+    {
+        "id": "0000000704",
+        "question": "What is the average sales of Item 10 and Item 15?\n(A) 6\n(B) 15\n(C) 9\n(D) 12\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the average sales of Item 10 and Item 15?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0704.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "calculation",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1728,
+            4326,
+            2112,
+            4710
+        ]
+    },
+    {
+        "id": "0000000708",
+        "question": "What is the color of the flag?\n(A) white\n(B) blue\n(C) green\n(D) red\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the flag?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0708.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            3765,
+            5058,
+            4149,
+            5442
+        ]
+    },
+    {
+        "id": "0000000712",
+        "question": "What is the color of the car?\n(A) red\n(B) blue\n(C) white\n(D) green\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the car?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0712.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            384.0,
+            6681.0,
+            844.0,
+            7141.0
+        ]
+    },
+    {
+        "id": "0000000716",
+        "question": "What is the color of the house?\n(A) white\n(B) blue\n(C) red\n(D) green\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the color of the house?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0716.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            2918.0,
+            1904.0,
+            3378.0,
+            2364.0
+        ]
+    },
+    {
+        "id": "0000000720",
+        "question": "How many people are there in the boat?\n(A) Four\n(B) Three\n(C) Two\n(D) One\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "How many people are there in the boat?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0720.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "counting",
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            2688.0,
+            3456.0,
+            3148.0,
+            3916.0
+        ]
+    },
+    {
+        "id": "0000000724",
+        "question": "What's the color of the car?\n(A) Red\n(B) Blue\n(C) White\n(D) Green\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What's the color of the car?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0724.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            5606,
+            4300,
+            5990,
+            4684
+        ]
+    },
+    {
+        "id": "0000000728",
+        "question": "What piece of equipment is prominently visible in the person's possession?\n(A) A golf bag with golf clubs\n(B) A tennis racket\n(C) A fishing rod\n(D) A baseball bat\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What piece of equipment is prominently visible in the person's possession?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0728.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "object_identification",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            4531,
+            3302,
+            4915,
+            3686
+        ]
+    },
+    {
+        "id": "0000000732",
+        "question": "Which country's flag is on the left?\n(A) Germany\n(B) Japan\n(C) United Kingdom\n(D) American\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Which country's flag is on the left?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0732.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "object_identification",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1121.0,
+            2163.0,
+            1581.0,
+            2623.0
+        ]
+    },
+    {
+        "id": "0000000736",
+        "question": "The flag on the right in the image represents which German federal state?\n(A) Bavaria\n(B) Saxony\n(C) Hesse\n(D) Baden-W\u00fcrttemberg\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "The flag on the right in the image represents which German federal state?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0736.jpg",
+        "category": "cross",
+        "n_objects_required": "?",
+        "question_type": "other",
+        "original_answer": "C",
+        "crop_answer": "A",
+        "bbox": [
+            7025,
+            3504,
+            7409,
+            3888
+        ]
+    },
+    {
+        "id": "0000000740",
+        "question": "Which country's naval ship is depicted in the image based on the flag shown?\n(A) Netherlands\n(B) France\n(C) Germany\n(D) Belgium\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Which country's naval ship is depicted in the image based on the flag shown?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0740.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "object_identification",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            5415.0,
+            1284.0,
+            5951.0,
+            1820.0
+        ]
+    },
+    {
+        "id": "0000000744",
+        "question": "In which country is this license plate registered?\n(A) Iceland\n(B) China\n(C) Sweden\n(D) Norway\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "In which country is this license plate registered?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0744.jpg",
+        "category": "single",
+        "n_objects_required": "1",
+        "question_type": "text_ocr",
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            6799,
+            2667,
+            7183,
+            3051
+        ]
+    },
+    {
+        "id": "0000000748",
+        "question": "Who is the founder of the company that makes the square white adapter shown in the image?\n(A) Steve Jobs\n(B) Jeff Bezos\n(C) Bill Gates\n(D) Wenbin Wang\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "Who is the founder of the company that makes the square white adapter shown in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0748.jpg",
+        "category": "single",
+        "n_objects_required": "?",
+        "question_type": "other",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            3379,
+            2150,
+            3763,
+            2534
+        ]
+    },
+    {
+        "id": "0000000752",
+        "question": "What is the position of the blue backpack relative to the airplane?\n(A) Below and to the left of the airplane\n(B) Upon and to the right of the airplane\n(C) Upon and to the left of the airplane\n(D) Below and to the right of the airplane\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the position of the blue backpack relative to the airplane?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0752.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            6628.0,
+            3345.0,
+            7164.0,
+            3881.0
+        ]
+    },
+    {
+        "id": "0000000756",
+        "question": "What is the position of the blue backpack relative to the umbrella?\n(A) Below and to the right of the umbrella\n(B) Upon and to the left of the umbrella\n(C) Below and to the left of the umbrella\n(D) Upon and to the right of the umbrella\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the position of the blue backpack relative to the umbrella?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0756.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "C",
+        "crop_answer": "C",
+        "bbox": [
+            2151.0,
+            3763.0,
+            2841.0,
+            4453.0
+        ]
+    },
+    {
+        "id": "0000000760",
+        "question": "What is the position of the blue backpack relative to the wooden box?\n(A) On top of the wooden box\n(B) To the left of the wooden box\n(C) Below the wooden box\n(D) To the right of the wooden box\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the position of the blue backpack relative to the wooden box?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0760.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            6067,
+            2688,
+            6451,
+            3072
+        ]
+    },
+    {
+        "id": "0000000764",
+        "question": "What is the position of the wooden jewelry box relative to the clock?\n(A) To the left of the clock\n(B) Over the clock\n(C) Below the clock\n(D) To the right of the clock\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the position of the wooden jewelry box relative to the clock?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0764.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "B",
+        "crop_answer": "A",
+        "bbox": [
+            2841,
+            2380,
+            3225,
+            2764
+        ]
+    },
+    {
+        "id": "0000000768",
+        "question": "How many chairs are there in the image?\n(A) Two\n(B) One\n(C) Three\n(D) Four\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "How many chairs are there in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0768.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "counting",
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            3574,
+            5224,
+            3958,
+            5608
+        ]
+    },
+    {
+        "id": "0000000772",
+        "question": "What direction are the chairs facing in the image?\n(A) The chairs are facing each other\n(B) The chairs are facing the window\n(C) The chairs are facing away from each other\n(D) The chairs are facing towards the staircase\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What direction are the chairs facing in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0772.jpg",
+        "category": "cross",
+        "n_objects_required": "1",
+        "question_type": "single_attribute",
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            3410,
+            5224,
+            3794,
+            5608
+        ]
+    },
+    {
+        "id": "0000000776",
+        "question": "What is the position of the blue backpack relative to the warning sign?\n(A) To the left of the warning sign\n(B) To the right of the warning sign\n(C) On top of the warning sign\n(D) Below the warning sign\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the position of the blue backpack relative to the warning sign?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0776.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            5606.0,
+            4070.0,
+            6066.0,
+            4530.0
+        ]
+    },
+    {
+        "id": "0000000780",
+        "question": "What is the position of the black car relative to the tram?\n(A) Behind the tram\n(B) To the left of the tram\n(C) In front of the tram\n(D) To the right of the tram\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the position of the black car relative to the tram?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0780.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "B",
+        "crop_answer": "A",
+        "bbox": [
+            1382,
+            1228,
+            1766,
+            1612
+        ]
+    },
+    {
+        "id": "0000000784",
+        "question": "How many people are there in the image?\n(A) Four\n(B) Two\n(C) One\n(D) Three\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "How many people are there in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0784.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "counting",
+        "original_answer": "D",
+        "crop_answer": "D",
+        "bbox": [
+            4454,
+            6681,
+            4838,
+            7065
+        ]
+    },
+    {
+        "id": "0000000788",
+        "question": "How many people are there in the image?\n(A) Five\n(B) Four\n(C) Two\n(D) Three\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "How many people are there in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0788.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "counting",
+        "original_answer": "A",
+        "crop_answer": "A",
+        "bbox": [
+            1228,
+            2304,
+            1612,
+            2688
+        ]
+    },
+    {
+        "id": "0000000792",
+        "question": "How many people are there in the image?\n(A) Two\n(B) One\n(C) Four\n(D) Three\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "How many people are there in the image?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0792.jpg",
+        "category": "cross",
+        "n_objects_required": "multi",
+        "question_type": "counting",
+        "original_answer": "B",
+        "crop_answer": "B",
+        "bbox": [
+            1612,
+            3763,
+            1996,
+            4147
+        ]
+    },
+    {
+        "id": "0000000796",
+        "question": "What is the position of the boat relative to the buildings?\n(A) To the left of the buildings\n(B) Below the buildings\n(C) To the right of the buildings\n(D) On the top of the buildings\nAnswer with the option's letter from the given choices directly.",
+        "short_question": "What is the position of the boat relative to the buildings?",
+        "labels": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+        ],
+        "image_path": "/data2/hejin/hr-bench/images_8k/0796.jpg",
+        "category": "cross",
+        "n_objects_required": "2",
+        "question_type": "relative_position",
+        "original_answer": "A",
+        "crop_answer": "C",
+        "bbox": [
+            76,
+            1305,
+            460,
+            1689
+        ]
+    }
+]

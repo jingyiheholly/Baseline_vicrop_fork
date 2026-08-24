@@ -2,17 +2,45 @@ import os
 from PIL import Image
 import torch
 import numpy as np
-from transformers import AutoProcessor, LlavaForConditionalGeneration, InstructBlipProcessor, InstructBlipForConditionalGeneration, Qwen2_5_VLForConditionalGeneration
+from transformers import AutoProcessor, LlavaForConditionalGeneration, InstructBlipProcessor, InstructBlipForConditionalGeneration
 import argparse
 from tqdm import tqdm
 import json
 from datasets import load_dataset
 
-from llava_methods import *
-from blip_methods import *
-from qwen2_5_methods import *
 from utils import *
 from info import *
+
+# every backend pulls in its own dependencies (skimage, qwen_vl_utils, a
+# recent transformers, ...); a missing one only disables that backend
+try:
+    from llava_methods import *
+except ImportError as e:
+    print(f"[warn] llava_methods unavailable ({e}); --model llava is disabled")
+try:
+    from blip_methods import *
+except ImportError as e:
+    print(f"[warn] blip_methods unavailable ({e}); --model blip is disabled")
+try:
+    from transformers import Qwen2_5_VLForConditionalGeneration
+    from qwen2_5_methods import *
+except ImportError as e:
+    print(f"[warn] qwen2_5_methods unavailable ({e}); --model qwen2_5 is disabled")
+try:
+    from transformers import LlavaOnevisionForConditionalGeneration
+    from llava_ov_methods import *
+except ImportError as e:
+    print(f"[warn] llava_ov_methods unavailable ({e}); --model llava_ov is disabled")
+try:
+    from transformers import Qwen2VLForConditionalGeneration
+    from qwen_vl_methods import *
+except ImportError as e:
+    print(f"[warn] qwen_vl_methods unavailable ({e}); --model qwen2_vl/qwen2_5_vl is disabled")
+try:
+    from transformers import InternVLForConditionalGeneration
+    from internvl_methods import *
+except ImportError as e:
+    print(f"[warn] internvl_methods unavailable ({e}); --model internvl3_5 is disabled")
 
 def vicrop_qa(model_name, method_name, image_path, question, model, processor, short_question):
     """
@@ -44,6 +72,12 @@ def vicrop_qa(model_name, method_name, image_path, question, model, processor, s
         bbox_size = 224
     elif model_name == "qwen2_5":
         bbox_size = 224
+    elif model_name == "llava_ov":
+        bbox_size = 384      # SigLIP input resolution of LLaVA-OneVision
+    elif model_name in ("qwen2_vl", "qwen2_5_vl"):
+        bbox_size = 224
+    elif model_name == "internvl3_5":
+        bbox_size = 448      # InternVL tile size
 
     image = Image.open(image_path).convert("RGB")
     model.eval()
@@ -173,7 +207,50 @@ def vicrop_qa(model_name, method_name, image_path, question, model, processor, s
         multi_generation = processor.batch_decode(multi_generate_ids_trimmed, skip_special_tokens=True, clean_up_tokenization_spaces=False)[0]
 
         return ori_generation, multi_generation, bbox, num_img_tokens
-        
+
+    elif model_name in ("llava_ov", "qwen2_vl", "qwen2_5_vl", "internvl3_5"):
+
+        # these four share a chat-template interface and a native multi-image
+        # prompt, so only the per-model map functions differ
+        METHODS = {
+            "llava_ov": (prepare_llava_ov_input, rel_attention_llava_ov,
+                         gradient_attention_llava_ov, pure_gradient_llava_ov),
+            "qwen2_vl": (prepare_qwen_vl_input, rel_attention_qwen_vl,
+                         gradient_attention_qwen_vl, None),
+            "qwen2_5_vl": (prepare_qwen_vl_input, rel_attention_qwen_vl,
+                           gradient_attention_qwen_vl, None),
+            "internvl3_5": (prepare_internvl_input, rel_attention_internvl,
+                            gradient_attention_internvl, None),
+        }
+        prepare, rel_att_fn, grad_att_fn, pure_grad_fn = METHODS[model_name]
+
+        prompt = f'{question} Answer the question using a single word or phrase.'
+        short_prompt = f'{short_question} Answer the question using a single word or phrase.'
+        general_prompt = f'{general_question} Answer the question using a single word or phrase.'
+
+        def generate(images, text):
+            inputs = prepare(images, text, processor).to(model.device, torch.bfloat16)
+            generate_ids = model.generate(**inputs, max_new_tokens=20, do_sample=False)
+            trimmed = [out[len(inp):] for inp, out in zip(inputs.input_ids, generate_ids)]
+            return processor.batch_decode(trimmed, skip_special_tokens=True,
+                                          clean_up_tokenization_spaces=False)[0].strip()
+
+        ori_generation = generate(image, prompt)
+        torch.cuda.empty_cache()
+
+        # all four tile or scale natively, so there is no *_high variant
+        fn = {"rel_att": rel_att_fn, "grad_att": grad_att_fn, "pure_grad": pure_grad_fn}.get(method_name)
+        if fn is None:
+            raise ValueError(f"method {method_name} is not implemented for {model_name}")
+        att_map = fn(image, short_prompt, general_prompt, model, processor)
+
+        bbox = bbox_from_att_image_adaptive(att_map, image.size, bbox_size)
+        crop_image = image.crop(bbox)
+
+        multi_generation = generate([image, crop_image], prompt)
+
+        return ori_generation, multi_generation, bbox
+
 
 def main(args):
     """
@@ -211,7 +288,20 @@ def main(args):
         model = Qwen2_5_VLForConditionalGeneration.from_pretrained(args.model_id, torch_dtype=torch.bfloat16, low_cpu_mem_usage=True).to(args.device)
         processor = AutoProcessor.from_pretrained(args.model_id, max_pixels=max_pixels)
         processor.image_processor.size["longest_edge"] = max_pixels # this is likely a bug in current transformers (4.50.0) library, passing in max_pixels to from_pretrained does not work
-    
+    elif args.model == 'llava_ov':
+        # sdpa, not eager: the attention map is captured one layer at a time by
+        # llava_ov_methods, so no L x L attention tensor is ever materialised
+        model = LlavaOnevisionForConditionalGeneration.from_pretrained(args.model_id, torch_dtype=torch.bfloat16, low_cpu_mem_usage=True, attn_implementation="sdpa").to(args.device)
+        processor = AutoProcessor.from_pretrained(args.model_id)
+    elif args.model in ('qwen2_vl', 'qwen2_5_vl', 'internvl3_5'):
+        # sdpa for the same reason as llava_ov: the map is captured one layer at
+        # a time, so no L x L attention tensor is ever materialised
+        cls = {'qwen2_vl': Qwen2VLForConditionalGeneration,
+               'qwen2_5_vl': Qwen2_5_VLForConditionalGeneration,
+               'internvl3_5': InternVLForConditionalGeneration}[args.model]
+        model = cls.from_pretrained(args.model_id, torch_dtype=torch.bfloat16, low_cpu_mem_usage=True, attn_implementation="sdpa").to(args.device)
+        processor = AutoProcessor.from_pretrained(args.model_id)
+
     if os.path.exists(args.question_path):
         with open(args.question_path, "r") as f:
             whole_data = json.load(f)
@@ -264,6 +354,7 @@ def main(args):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", type=str, default="llava", choices=model_to_fullname.keys())
+    parser.add_argument("--model_id", type=str, default=None, help="override the checkpoint (e.g. a local snapshot path)")
     parser.add_argument("--task", type=str, default="textvqa", choices=task_to_question_path.keys())
     parser.add_argument("--method", type=str, default="new", choices=["rel_att", "pure_grad", "grad_att", "grad", "rel_att_high", "pure_grad_high", "grad_att_high", "grad_high"])
     parser.add_argument("--save_path", type=str, default="./playground/data/results")
@@ -275,7 +366,7 @@ if __name__ == "__main__":
 
     output_name = f'{args.model}-{args.task}-{args.method}.json'
 
-    args.model_id = model_to_fullname[args.model]
+    args.model_id = args.model_id or model_to_fullname[args.model]
 
     args.output_path = os.path.join(args.save_path, output_name)
 

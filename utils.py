@@ -2,8 +2,6 @@ import torchvision.transforms.functional as TF
 import numpy as np
 import os
 from scipy.ndimage import median_filter
-from skimage.measure import block_reduce
-from qwen_vl_utils import process_vision_info
 from io import BytesIO
 import base64
 
@@ -21,6 +19,8 @@ def prepare_qwen2_5_input(messages, processor):
     """
     Prepare the input for Qwen2.5VL.
     """
+
+    from qwen_vl_utils import process_vision_info
 
     text = processor.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
     image_inputs, video_inputs = process_vision_info(messages)
@@ -53,6 +53,7 @@ def high_pass_filter(image, resolusion, km=7, kh=3, reduce=True):
     h_brightness = np.sqrt(np.square(h).sum(axis=0))
     h_brightness = median_filter(h_brightness, size=km)
     if reduce:
+        from skimage.measure import block_reduce
         h_brightness = block_reduce(h_brightness, block_size=(14, 14), func=np.sum)
 
     return h_brightness

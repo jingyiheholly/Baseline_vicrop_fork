@@ -48,6 +48,36 @@ bash run_all.sh textvqa qwen2_5 rel_att
 
 You can adjust the attention layers [here](qwen2_5_methods.py#L9), and the model resolution [here](run.py#L211).
 
+### Running LLaVA-OneVision
+
+```bash
+bash run_all.sh vstar llava_ov rel_att
+```
+
+Attention layer and token region are set [here](llava_ov_methods.py#L46).  Notes
+specific to OneVision:
+
+* Anyres puts `729` base-tile tokens (27x27) in front of a `rows x (cols+1)`
+  high-resolution grid whose last column is the `image_newline` token.  The map
+  can be read off either block (`region="base"|"hires"|"both"`); `hires` is the
+  default and measurably better.
+* `output_attentions=True` is not usable here -- 28 layers x 28 heads x L^2 is
+  ~35 GB at L=4.7k.  The map is captured one layer at a time from the last query
+  row only, so the model is loaded with `sdpa` and memory stays O(heads*L).
+* `ATT_LAYER` defaults are measured, not inherited -- 24 for LLaVA-OneVision and
+  Qwen2-VL, 22 for Qwen2.5-VL, 30 for InternVL3.5 (which also prefers the tile
+  grid over its thumbnail).  Re-pick with a single sweep:
+
+```bash
+python eval_vstar_ov.py --model llava_ov --n 24 --layers 16,20,22,24 --region base,hires
+python eval_vstar_ov.py --model internvl3_5 --n 24 --layers 24,28,30,32 --region hires,thumb
+```
+
+  which reports how often the resulting crop actually contains the V* target
+  (all requested layers come from one forward pass).  `viz_ov_crop.py` draws the
+  map and the crop over the image.
+* There is no `*_high` variant: anyres already produces a high-resolution map.
+
 ### TextVQA ground truth bounding boxes
 
 Through [link](https://huggingface.co/datasets/jrzhang/TextVQA_GT_bbox), or directly download with:
@@ -153,8 +183,26 @@ python get_score.py --data_dir ./data/results --save_path ./
 ### Models
 - LLaVA-1.5 (`llava`)
 - InstructBLIP (`blip`)
+- Qwen-2.5-VL, paper implementation at 256 visual tokens (`qwen2_5`)
+- LLaVA-OneVision (`llava_ov`)
+- Qwen2-VL (`qwen2_vl`)
+- Qwen2.5-VL at native resolution (`qwen2_5_vl`)
+- InternVL3 / InternVL3.5 (`internvl3_5`)
 
-For implementation details, see `llava_methods.py` and `blip_methods.py`. Please feel free to explore other MLLMs!
+For implementation details, see `llava_methods.py`, `blip_methods.py`,
+`qwen2_5_methods.py`, `llava_ov_methods.py`, `qwen_vl_methods.py` and
+`internvl_methods.py`.  The last four share `attn_capture.py`, which captures a
+single layer's last attention row instead of using `output_attentions=True`
+(28-36 layers x L^2 does not fit alongside the weights at these resolutions).
+
+Visual token layouts differ per model and each is reconstructed from the
+processor's own arithmetic:
+
+| model | layout | thumbnail |
+|---|---|---|
+| `llava_ov` | 729 base tokens, then `rows x (cols+1)` anyres with a newline column | first |
+| `qwen2_vl`, `qwen2_5_vl` | flat `(h/2) x (w/2)` grid from `image_grid_thw` | none |
+| `internvl3_5` | `n` row-major 16x16 tiles on a cols x rows canvas | last | Please feel free to explore other MLLMs!
 
 ## 📝 Method Details
 
